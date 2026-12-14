@@ -1,0 +1,18 @@
+/* s01 — Teaser (16/11). Ecrã 1: foto com a frase; ecrã 2: assinatura e data, sem preço.
+   Grade e papéis de texto comuns em campanha.css (.bf-story…); aqui só o que é desta peça. */
+
+.s01__foto { object-position: 70% 30%; }
+.s01__velatura {
+  background: linear-gradient(to top, rgb(10 22 40 / 0.97) 0%, rgb(10 22 40 / 0.9) 40%, rgb(10 22 40 / 0.2) 70%, rgb(10 22 40 / 0.55) 100%);
+}
+
+.s01--foto .s01__corpo { align-self: end; }
+.s01__frase { font-size: 84px; }
+.s01__linha { width: 620px; margin-left: -64px; }
+
+.s01--data .s01__luz { --luz-quente: 0% 85%; --luz-quente-a: 0.22; --luz-fria: 100% 0%; }
+.s01__assinatura .bf-assinatura__evento { font-size: 94px; }
+.s01__assinatura .bf-assinatura__marca { font-size: 138px; }
+.s01__chega { font-size: 48px; }
+.s01__data { font-size: 60px; }
+.s01__linha-base { position: absolute; left: 0; width: 640px; top: 1500px; }

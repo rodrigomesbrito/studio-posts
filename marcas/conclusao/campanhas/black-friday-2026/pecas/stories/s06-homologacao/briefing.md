@@ -1,0 +1,74 @@
+# s06-homologacao — Briefing
+
+> Fonte principal da copy aprovada desta publicação: o texto da arte, a legenda e o CTA saem daqui.
+> Marcadores [PENDENTE] em "Texto da arte", "Legenda" ou "CTA" impedem o envio para aprovação.
+
+## Identificação
+- Referência: conclusao/black-friday-2026/s06-homologacao
+- Formato: Story (1080 × 1920 px, 1 ecrã)
+- Família de layout: institucional
+- Fase: confianca
+- Data prevista: 2026-11-23
+- Canal: Instagram (Facebook e LinkedIn fora do âmbito — decisão de 2026-11-04)
+- Origem: briefing definitivo, §12, 23/11 (Stories 09–10)
+
+## Objetivo
+Credibilidade: acompanha o post 04.
+
+## Público
+Pessoas com licenciatura que pretendem desenvolver competências técnicas em Segurança no Trabalho (segmentos 1, 2 e 3 do briefing, §6).
+
+## Texto da arte
+<!-- Padrão v3 dos Stories (2026-11-18, pedido do usuário: "refina todos os stories e coloca no novo padrão"). Em todos os ecrãs: cabeçalho com logótipo e etiqueta; rodapé com a linha de luz. Textos fixos acrescentados: etiqueta "BLACK FRIDAY CONCLUSÃO" (ou "CURSO TSST" nos ecrãs que já mostram a assinatura ou a nota "Curso TSST.", que passa para a etiqueta/rodapé) e rodapé "Curso TSST" (ou "Técnico Superior de Segurança no Trabalho"). O texto de cada ecrã abaixo não mudou; requisito e botões passaram para o rodapé. Versão anterior em versoes/*-v2-antes-do-padrao-v3/. -->
+<!-- Texto exato do briefing definitivo (§12, 23/11 (Stories 09–10)). Negrito/maiúsculas são direção visual. -->
+<!-- Cortes de 2026-11-18 (análise dos Stories aprovada pelo usuário: "Sim, aplicar todos"). Texto/ecrãs cortados (só registo, não vão na arte):
+### Story 10
+540 HORAS DE FORMAÇÃO
+
+420h a distância.
+
+120h práticas.
+
+Licenciatura obrigatória.
+
+Conheça o curso.
+Versão anterior em versoes/*-v3-antes-dos-cortes/. -->
+### Story 09
+FORMAÇÃO TSST HOMOLOGADA PELA ACT
+
+Autoridade para as Condições do Trabalho.
+
+Licenciatura obrigatória.
+
+## Legenda
+Não se aplica (Story).
+
+## CTA
+Conheça o curso. (Story 10) → autocolante de link → página oficial do curso (dados-aprovados › link-curso).
+
+## Direção visual
+- Story 09: anel com visto + título; homologação só em texto (sem logótipo da ACT).
+- Story 10: 540 na voz de luz, barra 420/120, requisito em pílula, botão e zona de link.
+
+## Referências
+Referências da campanha em `campanha.md` › Referências utilizadas (só inspiração; nada é copiado nem entra na peça).
+
+## Imagens necessárias
+- Ecrã 1: `fundo-capacete` (F3); ecrã 2 desfocada.
+
+Estado: ver `mapa-imagens.md`; todas em simulação até a aprovação dos layouts e o ok para gerar.
+
+### Imagens no padrão v3 (2026-11-18, após os cortes)
+- Ecrã 1 (Homologada): Rascunho gerado (não aprovado). (`fundo-capacete-20261104-072508-1.png`).
+
+## Dependências
+- Dados (chaves de dados-aprovados.md): homologacao, duracao, requisito-acesso, link-curso
+- Publicações: nenhuma
+
+## Critérios de aceite
+- [ ] Texto da arte idêntico ao aprovado neste briefing
+- [ ] Nenhum dado comercial pendente
+- [ ] Uma leitura principal clara, uma secundária e CTA identificável
+- [ ] Legível em miniatura no telemóvel
+- [ ] Coerente com a direção de arte aprovada (v2 "Linha de luz")
+- [ ] Textos e CTA dentro da área segura do Story; zona do autocolante livre

@@ -1,0 +1,18 @@
+/* s02 — Cinco razões (18/11). Ecrã 1: foto com o "5" na voz de luz; ecrã 2: três ideias com visto e partilha do carrossel.
+   Grade e papéis de texto comuns em campanha.css (.bf-story…); aqui só o que é desta peça. */
+
+.s02__foto { object-position: 60% 30%; }
+.s02__velatura {
+  background: linear-gradient(to top, rgb(10 22 40 / 0.97) 0%, rgb(10 22 40 / 0.9) 40%, rgb(10 22 40 / 0.2) 70%, rgb(10 22 40 / 0.55) 100%);
+}
+
+.s02--foto .s02__corpo { align-self: end; }
+.s02__capa { display: flex; align-items: flex-end; gap: 30px; }
+.s02__capa-numero { font-size: 440px; line-height: 0.72; }
+.s02__capa-texto { font-size: 64px; line-height: 1; }
+
+.s02--ideias .s02__luz { --luz-quente: 10% 30%; --luz-quente-a: 0.18; --luz-fria: 100% 100%; }
+.s02__ideias { display: grid; gap: 22px; font-size: 58px; }
+.s02__ideias > span { display: flex; align-items: center; gap: 24px; }
+.s02__ideias .bf-check { font-size: 0.8em; }
+.s02__autocolante--partilha { --autocolante: 420px; width: 100%; }

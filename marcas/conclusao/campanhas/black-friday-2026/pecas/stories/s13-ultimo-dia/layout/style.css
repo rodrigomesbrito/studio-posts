@@ -1,0 +1,16 @@
+/* s13-ultimo-dia — Último dia (30/11): acompanha o post 10; fita de segurança.
+   Padrão v3 dos Stories (2026-11-18): sistema comum em campanha.css (.bf-st…); aqui só o que é desta peça. */
+
+.s13--1 .s13__foto { transform: translateY(298px) scale(1.04); }
+.s13--2 .s13__foto { transform: translateY(191px) scale(1.04); }
+
+.s13__luz { --luz-quente: 50% 60%; --luz-quente-a: 0.26; --luz-fria: 50% 0%; --luz-fria-a: 0.1; }
+.s13__fita { top: 360px; --fita-angulo: -5deg; z-index: 1; }
+.s13--1 .bf-grelha { z-index: 2; }
+.s13__ultimo { --t: 140px; }
+.s13__assinatura { margin-top: 30px; }
+.s13__assinatura .bf-assinatura__evento { font-size: 52px; }
+.s13__assinatura .bf-assinatura__marca { font-size: 78px; }
+.s13__termina { --t: 108px; }
+.s13__data { margin-top: 22px; font-size: 40px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cor-amarelo); }
+.s13__passo { --t: 90px; }

@@ -1,0 +1,20 @@
+/* s08 — É amanhã (26/11). Coerente com o post 06: preto, "27" gigante ao fundo, sem preço; ecrã 2 com a contagem decrescente.
+   Grade e papéis de texto comuns em campanha.css (.bf-story…); aqui só o que é desta peça. */
+
+.s08__luz { --luz-quente: 50% 45%; --luz-quente-a: 0.24; --luz-fria: 50% 100%; --luz-fria-a: 0.2; }
+.s08__falta { display: grid; justify-items: center; font-size: 130px; line-height: 0.9; }
+.s08__um { font-size: 560px; line-height: 0.8; margin: 10px 0 -10px; }
+.s08__assinatura .bf-assinatura__evento { font-size: 56px; }
+.s08__assinatura .bf-assinatura__marca { font-size: 82px; }
+.s08__data { font-size: 52px; }
+.s08__horizonte { position: absolute; left: 0; right: 0; top: 1500px; }
+
+.s08__numeral { left: 50%; top: 260px; transform: translateX(-50%); font-size: 1100px; }
+.s08__amanha {
+  font-size: 180px;
+  line-height: 0.88;
+  color: var(--cor-amarelo);
+  text-shadow: 0 0 0.16em rgb(var(--luz-quente-rgb) / 0.45);
+}
+.s08__texto { max-width: 22ch; }
+.s08__autocolante--contagem { --autocolante: 300px; width: 100%; }

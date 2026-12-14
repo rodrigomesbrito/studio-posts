@@ -1,0 +1,16 @@
+/* s12 — Último dia (30/11). Coerente com o post 08: "ÚLTIMO DIA!" e 499 € em destaque; ecrã 2 com o prazo e o link.
+   Grade e papéis de texto comuns em campanha.css (.bf-story…); aqui só o que é desta peça. */
+
+.s12--ultimo .s12__luz { --luz-quente: 50% 66%; --luz-quente-a: 0.26; --luz-fria: 50% 0%; --luz-fria-a: 0.18; }
+.s12--termina .s12__luz { --luz-quente: 0% 45%; --luz-quente-a: 0.2; --luz-fria: 100% 100%; --luz-fria-a: 0.18; }
+.s12__ultimo { font-size: 150px; line-height: 0.9; }
+.s12__assinatura .bf-assinatura__evento { font-size: 56px; }
+.s12__assinatura .bf-assinatura__marca { font-size: 84px; }
+.s12--ultimo .s12__oferta { --preco: 320px; }
+.s12__termina { font-size: 124px; }
+.s12__hora { font-size: 46px; font-weight: 800; letter-spacing: 0.02em; color: var(--cor-amarelo); }
+.s12__lista { list-style: none; display: grid; width: 100%; padding: 14px 40px; }
+.s12__lista li { display: flex; align-items: center; gap: 24px; padding: 26px 0; font-size: 42px; font-weight: 500; }
+.s12__lista li + li { border-top: 2px solid var(--cor-suave); }
+.s12__preco { font-weight: 800; color: var(--cor-amarelo); }
+.s12__autocolante--link { --autocolante: 180px; width: 100%; }

@@ -1,0 +1,507 @@
+[
+  {
+    "id": "s01-teaser",
+    "formato": "story",
+    "familia": "teaser",
+    "caminho": "pecas/stories/s01-teaser",
+    "fase": "interesse",
+    "data": "2026-11-16",
+    "estado": "em-producao",
+    "dependencias": {
+      "dados": [
+        "inicio-oferta"
+      ],
+      "publicacoes": []
+    },
+    "revisao": {
+      "ultimaPrevia": {
+        "em": "2026-11-03T21:49:01.706Z",
+        "hash": "4bf123b7b303ddd0d9948c1a41810d520c71f9619cde4dc339a96bbba5d5ba32",
+        "erros": 0,
+        "avisos": 1
+      },
+      "submetida": null,
+      "aprovada": null,
+      "exportada": null
+    },
+    "bloqueio": null,
+    "historico": [
+      {
+        "em": "2026-11-03T19:57:03.869Z",
+        "de": null,
+        "para": "planejada"
+      },
+      {
+        "em": "2026-11-03T21:44:57.762Z",
+        "de": "planejada",
+        "para": "em-producao",
+        "motivo": "primeira prévia gerada"
+      }
+    ]
+  },
+  {
+    "id": "s02-cinco-razoes",
+    "formato": "story",
+    "familia": "informativo",
+    "caminho": "pecas/stories/s02-cinco-razoes",
+    "fase": "interesse",
+    "data": "2026-11-18",
+    "estado": "em-producao",
+    "dependencias": {
+      "dados": [
+        "requisito-acesso"
+      ],
+      "publicacoes": []
+    },
+    "revisao": {
+      "ultimaPrevia": {
+        "em": "2026-11-03T21:49:03.261Z",
+        "hash": "30920fb01d1ee6481b18cccb020edd56e6f0080834606c0d1e9bd127e724d385",
+        "erros": 0,
+        "avisos": 1
+      },
+      "submetida": null,
+      "aprovada": null,
+      "exportada": null
+    },
+    "bloqueio": null,
+    "historico": [
+      {
+        "em": "2026-11-03T19:57:04.957Z",
+        "de": null,
+        "para": "planejada"
+      },
+      {
+        "em": "2026-11-03T21:45:02.934Z",
+        "de": "planejada",
+        "para": "em-producao",
+        "motivo": "primeira prévia gerada"
+      }
+    ]
+  },
+  {
+    "id": "s03-sondagem",
+    "formato": "story",
+    "familia": "informativo",
+    "caminho": "pecas/stories/s03-sondagem",
+    "fase": "interesse",
+    "data": "2026-11-19",
+    "estado": "em-producao",
+    "dependencias": {
+      "dados": [],
+      "publicacoes": []
+    },
+    "revisao": {
+      "ultimaPrevia": {
+        "em": "2026-11-03T21:49:04.553Z",
+        "hash": "8b9643ebc7082f1676183b6647ae9e6ec47977910f84dbcb5858c201b8c21b58",
+        "erros": 0,
+        "avisos": 0
+      },
+      "submetida": null,
+      "aprovada": null,
+      "exportada": null
+    },
+    "bloqueio": null,
+    "historico": [
+      {
+        "em": "2026-11-03T19:57:05.830Z",
+        "de": null,
+        "para": "planejada"
+      },
+      {
+        "em": "2026-11-03T21:45:07.405Z",
+        "de": "planejada",
+        "para": "em-producao",
+        "motivo": "primeira prévia gerada"
+      }
+    ]
+  },
+  {
+    "id": "s04-nao-se-improvisa",
+    "formato": "story",
+    "familia": "institucional",
+    "caminho": "pecas/stories/s04-nao-se-improvisa",
+    "fase": "confianca",
+    "data": "2026-11-20",
+    "estado": "em-producao",
+    "dependencias": {
+      "dados": [],
+      "publicacoes": []
+    },
+    "revisao": {
+      "ultimaPrevia": {
+        "em": "2026-11-03T21:49:06.151Z",
+        "hash": "27af6fa6b80e3398337a0c889b9daa788ec006b3aa1cb55ea053372814a6388d",
+        "erros": 0,
+        "avisos": 0
+      },
+      "submetida": null,
+      "aprovada": null,
+      "exportada": null
+    },
+    "bloqueio": null,
+    "historico": [
+      {
+        "em": "2026-11-03T19:57:06.592Z",
+        "de": null,
+        "para": "planejada"
+      },
+      {
+        "em": "2026-11-03T21:45:12.144Z",
+        "de": "planejada",
+        "para": "em-producao",
+        "motivo": "primeira prévia gerada"
+      }
+    ]
+  },
+  {
+    "id": "s05-homologacao",
+    "formato": "story",
+    "familia": "institucional",
+    "caminho": "pecas/stories/s05-homologacao",
+    "fase": "confianca",
+    "data": "2026-11-23",
+    "estado": "em-producao",
+    "dependencias": {
+      "dados": [
+        "homologacao",
+        "duracao",
+        "requisito-acesso"
+      ],
+      "publicacoes": []
+    },
+    "revisao": {
+      "ultimaPrevia": {
+        "em": "2026-11-03T21:49:08.068Z",
+        "hash": "7c58567b7e6adf5fcc594e0422ed2ba6e659d8a74f1241061bfda25c853fc0c5",
+        "erros": 0,
+        "avisos": 0
+      },
+      "submetida": null,
+      "aprovada": null,
+      "exportada": null
+    },
+    "bloqueio": null,
+    "historico": [
+      {
+        "em": "2026-11-03T19:57:07.327Z",
+        "de": null,
+        "para": "planejada"
+      },
+      {
+        "em": "2026-11-03T21:45:17.206Z",
+        "de": "planejada",
+        "para": "em-producao",
+        "motivo": "primeira prévia gerada"
+      }
+    ]
+  },
+  {
+    "id": "s06-requisitos",
+    "formato": "story",
+    "familia": "informativo",
+    "caminho": "pecas/stories/s06-requisitos",
+    "fase": "confianca",
+    "data": "2026-11-24",
+    "estado": "em-producao",
+    "dependencias": {
+      "dados": [
+        "requisito-acesso"
+      ],
+      "publicacoes": []
+    },
+    "revisao": {
+      "ultimaPrevia": {
+        "em": "2026-11-03T21:49:09.705Z",
+        "hash": "a3e443b74323ee55e0c59c69333479d18013eb8211d3f0a4028c1b86f277f52f",
+        "erros": 0,
+        "avisos": 0
+      },
+      "submetida": null,
+      "aprovada": null,
+      "exportada": null
+    },
+    "bloqueio": null,
+    "historico": [
+      {
+        "em": "2026-11-03T19:57:08.056Z",
+        "de": null,
+        "para": "planejada"
+      },
+      {
+        "em": "2026-11-03T21:45:22.179Z",
+        "de": "planejada",
+        "para": "em-producao",
+        "motivo": "primeira prévia gerada"
+      }
+    ]
+  },
+  {
+    "id": "s07-duvidas",
+    "formato": "story",
+    "familia": "informativo",
+    "caminho": "pecas/stories/s07-duvidas",
+    "fase": "confianca",
+    "data": "2026-11-25",
+    "estado": "em-producao",
+    "dependencias": {
+      "dados": [],
+      "publicacoes": []
+    },
+    "revisao": {
+      "ultimaPrevia": {
+        "em": "2026-11-03T21:49:11.336Z",
+        "hash": "43c6973b8769ca53311fb055896f7bf415105f3f7cb716dbda717056e7223f68",
+        "erros": 0,
+        "avisos": 0
+      },
+      "submetida": null,
+      "aprovada": null,
+      "exportada": null
+    },
+    "bloqueio": null,
+    "historico": [
+      {
+        "em": "2026-11-03T19:57:08.777Z",
+        "de": null,
+        "para": "planejada"
+      },
+      {
+        "em": "2026-11-03T21:45:27.162Z",
+        "de": "planejada",
+        "para": "em-producao",
+        "motivo": "primeira prévia gerada"
+      }
+    ]
+  },
+  {
+    "id": "s08-e-amanha",
+    "formato": "story",
+    "familia": "teaser",
+    "caminho": "pecas/stories/s08-e-amanha",
+    "fase": "lancamento",
+    "data": "2026-11-26",
+    "estado": "em-producao",
+    "dependencias": {
+      "dados": [
+        "inicio-oferta"
+      ],
+      "publicacoes": []
+    },
+    "revisao": {
+      "ultimaPrevia": {
+        "em": "2026-11-03T21:49:13.506Z",
+        "hash": "e0dbf88fa81dd05bf2294b6f4c6717ab5a6e31ebdc8e5128dc431052f106e110",
+        "erros": 0,
+        "avisos": 0
+      },
+      "submetida": null,
+      "aprovada": null,
+      "exportada": null
+    },
+    "bloqueio": null,
+    "historico": [
+      {
+        "em": "2026-11-03T19:57:09.517Z",
+        "de": null,
+        "para": "planejada"
+      },
+      {
+        "em": "2026-11-03T21:45:33.235Z",
+        "de": "planejada",
+        "para": "em-producao",
+        "motivo": "primeira prévia gerada"
+      }
+    ]
+  },
+  {
+    "id": "s09-lancamento",
+    "formato": "story",
+    "familia": "promocional",
+    "caminho": "pecas/stories/s09-lancamento",
+    "fase": "lancamento",
+    "data": "2026-11-27",
+    "estado": "em-producao",
+    "dependencias": {
+      "dados": [
+        "preco-habitual",
+        "preco-black-friday",
+        "condicao-pagamento",
+        "requisito-acesso",
+        "homologacao",
+        "duracao",
+        "iva-precos",
+        "validacao-precos",
+        "pagina-inscricao",
+        "link-curso"
+      ],
+      "publicacoes": []
+    },
+    "revisao": {
+      "ultimaPrevia": {
+        "em": "2026-11-03T21:49:16.685Z",
+        "hash": "f2c60846e7fc32e5c30aaaf5aed437b9837d87e5a6b7284c923db1eca2c18ded",
+        "erros": 0,
+        "avisos": 0
+      },
+      "submetida": null,
+      "aprovada": null,
+      "exportada": null
+    },
+    "bloqueio": null,
+    "historico": [
+      {
+        "em": "2026-11-03T19:57:10.200Z",
+        "de": null,
+        "para": "planejada"
+      },
+      {
+        "em": "2026-11-03T21:45:40.288Z",
+        "de": "planejada",
+        "para": "em-producao",
+        "motivo": "primeira prévia gerada"
+      }
+    ]
+  },
+  {
+    "id": "s10-quem-pode",
+    "formato": "story",
+    "familia": "promocional",
+    "caminho": "pecas/stories/s10-quem-pode",
+    "fase": "conversao",
+    "data": "2026-11-28",
+    "estado": "em-producao",
+    "dependencias": {
+      "dados": [
+        "preco-black-friday",
+        "condicao-pagamento",
+        "requisito-acesso",
+        "fim-oferta",
+        "iva-precos",
+        "validacao-precos",
+        "pagina-inscricao"
+      ],
+      "publicacoes": []
+    },
+    "revisao": {
+      "ultimaPrevia": {
+        "em": "2026-11-03T21:49:18.485Z",
+        "hash": "43817916a6eba7f8f0ae62010360e7ffbf1a9e7c0c70bfbdf46c8bf3b43b115a",
+        "erros": 0,
+        "avisos": 0
+      },
+      "submetida": null,
+      "aprovada": null,
+      "exportada": null
+    },
+    "bloqueio": null,
+    "historico": [
+      {
+        "em": "2026-11-03T19:57:10.870Z",
+        "de": null,
+        "para": "planejada"
+      },
+      {
+        "em": "2026-11-03T21:45:46.081Z",
+        "de": "planejada",
+        "para": "em-producao",
+        "motivo": "primeira prévia gerada"
+      }
+    ]
+  },
+  {
+    "id": "s11-reforco",
+    "formato": "story",
+    "familia": "promocional",
+    "caminho": "pecas/stories/s11-reforco",
+    "fase": "conversao",
+    "data": "2026-11-29",
+    "estado": "em-producao",
+    "dependencias": {
+      "dados": [
+        "preco-black-friday",
+        "condicao-pagamento",
+        "requisito-acesso",
+        "homologacao",
+        "fim-oferta",
+        "iva-precos",
+        "validacao-precos",
+        "pagina-inscricao"
+      ],
+      "publicacoes": []
+    },
+    "revisao": {
+      "ultimaPrevia": {
+        "em": "2026-11-03T21:49:20.311Z",
+        "hash": "0924e280fdf709d02b9cab7165c941b59ced482e4f1e5d2c33117ce862a097ff",
+        "erros": 0,
+        "avisos": 0
+      },
+      "submetida": null,
+      "aprovada": null,
+      "exportada": null
+    },
+    "bloqueio": null,
+    "historico": [
+      {
+        "em": "2026-11-03T19:57:11.543Z",
+        "de": null,
+        "para": "planejada"
+      },
+      {
+        "em": "2026-11-03T21:45:51.713Z",
+        "de": "planejada",
+        "para": "em-producao",
+        "motivo": "primeira prévia gerada"
+      }
+    ]
+  },
+  {
+    "id": "s12-ultimo-dia",
+    "formato": "story",
+    "familia": "promocional",
+    "caminho": "pecas/stories/s12-ultimo-dia",
+    "fase": "conversao",
+    "data": "2026-11-30",
+    "estado": "em-producao",
+    "dependencias": {
+      "dados": [
+        "preco-black-friday",
+        "condicao-pagamento",
+        "requisito-acesso",
+        "fim-oferta",
+        "iva-precos",
+        "validacao-precos",
+        "pagina-inscricao",
+        "link-curso"
+      ],
+      "publicacoes": []
+    },
+    "revisao": {
+      "ultimaPrevia": {
+        "em": "2026-11-03T21:49:22.125Z",
+        "hash": "04dce83506f5af62aa45718d50a41893085a657f90e96c4833f650495e38dc26",
+        "erros": 0,
+        "avisos": 0
+      },
+      "submetida": null,
+      "aprovada": null,
+      "exportada": null
+    },
+    "bloqueio": null,
+    "historico": [
+      {
+        "em": "2026-11-03T19:57:12.268Z",
+        "de": null,
+        "para": "planejada"
+      },
+      {
+        "em": "2026-11-03T21:45:57.175Z",
+        "de": "planejada",
+        "para": "em-producao",
+        "motivo": "primeira prévia gerada"
+      }
+    ]
+  }
+]

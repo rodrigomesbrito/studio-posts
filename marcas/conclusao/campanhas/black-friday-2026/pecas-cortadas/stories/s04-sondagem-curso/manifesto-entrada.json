@@ -1,0 +1,38 @@
+{
+  "id": "s04-sondagem-curso",
+  "formato": "story",
+  "familia": "institucional",
+  "caminho": "pecas/stories/s04-sondagem-curso",
+  "fase": "interesse",
+  "data": "2026-11-19",
+  "estado": "em-producao",
+  "dependencias": {
+    "dados": [],
+    "publicacoes": []
+  },
+  "revisao": {
+    "ultimaPrevia": {
+      "em": "2026-11-18T17:33:56.183Z",
+      "hash": "4942fbe041f8e21d5aa0049f118f1e0afea83d0471166a2c6495b8ed21d3cf26",
+      "erros": 0,
+      "avisos": 1
+    },
+    "submetida": null,
+    "aprovada": null,
+    "exportada": null
+  },
+  "bloqueio": null,
+  "historico": [
+    {
+      "em": "2026-11-04T09:26:56.037Z",
+      "de": null,
+      "para": "planejada"
+    },
+    {
+      "em": "2026-11-04T09:30:05.022Z",
+      "de": "planejada",
+      "para": "em-producao",
+      "motivo": "primeira prévia gerada"
+    }
+  ]
+}

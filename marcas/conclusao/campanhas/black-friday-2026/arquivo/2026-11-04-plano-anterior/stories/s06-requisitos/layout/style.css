@@ -1,0 +1,10 @@
+/* s06 — Requisitos (24/11). Coerente com o carrossel 05; "licenciatura" em destaque; ecrã 2 com partilha do carrossel.
+   Grade e papéis de texto comuns em campanha.css (.bf-story…); aqui só o que é desta peça. */
+
+.s06--requisito .s06__luz { --luz-quente: 20% 62%; --luz-quente-a: 0.2; --luz-fria: 100% 0%; }
+.s06--carrossel .s06__luz { --luz-quente: 100% 30%; --luz-quente-a: 0.14; --luz-fria: 0% 100%; }
+.s06__pergunta { font-size: 104px; }
+.s06__palavra { text-shadow: var(--brilho); }
+.s06__linha { width: 600px; margin-left: -64px; }
+.s06__pergunta2 { font-size: 96px; }
+.s06__autocolante--partilha { --autocolante: 420px; width: 100%; }

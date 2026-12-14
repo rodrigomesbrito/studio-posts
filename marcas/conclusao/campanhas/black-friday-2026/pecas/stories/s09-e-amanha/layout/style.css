@@ -1,0 +1,18 @@
+/* s09-e-amanha — Véspera (26/11): contagem, como o post 07.
+   Padrão v3 dos Stories (2026-11-18): sistema comum em campanha.css (.bf-st…); aqui só o que é desta peça. */
+
+
+
+.s09__luz { --luz-quente: 50% 44%; --luz-quente-a: 0.2; --luz-fria: 50% 100%; --luz-fria-a: 0.12; }
+.s09__falta { display: grid; justify-items: center; }
+.s09__palavra { --t: 120px; }
+.s09__um { --numero: 560px; line-height: 0.82; margin: 10px 0 0; }
+.s09__assinatura { margin-top: 56px; }
+.s09__assinatura .bf-assinatura__evento { font-size: 56px; }
+.s09__assinatura .bf-assinatura__marca { font-size: 84px; }
+.s09__numeral { left: 50%; top: 330px; transform: translateX(-50%); font-size: 1000px; color: transparent; -webkit-text-stroke: 2px rgb(255 255 255 / 0.07); filter: none; }
+.s09__amanha { font-size: 184px; line-height: 0.88; color: var(--cor-amarelo); text-shadow: 0 0 0.14em rgb(var(--luz-quente-rgb) / 0.4); }
+.s09__data { justify-self: center; margin-top: 56px; font-size: 48px; }
+.s09__apoio { max-width: 17em; margin-top: 40px; }
+.s09__prepare { --t: 96px; }
+.s09__junto { white-space: nowrap; }

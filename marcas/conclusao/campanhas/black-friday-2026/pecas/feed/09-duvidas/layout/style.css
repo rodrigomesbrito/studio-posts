@@ -1,0 +1,31 @@
+/* 09 — Dúvidas antes da inscrição? (v3, 2026-11-18). Carrossel de conversão em preto, mesma estrutura do 02/05/06
+   (.bf-car): foto em todos os slides, "Dúvida 0X", respostas curtas e acesas, preço com a condição colada. */
+
+.bf-car.c09 { --tinta-rgb: 60 60 70; }
+.c09 .bf-car__topo-sombra { background: linear-gradient(to bottom, rgb(7 9 13 / 0.7), rgb(7 9 13 / 0)); }
+.c09 .bf-requisito, .c09 .bf-chip { background: rgb(7 9 13 / 0.6); }
+
+.c09__capa { --t: 100px; max-width: 8.6em; }
+.c09--1 { --janela-h: 860px; } .c09--1 .c09__foto { object-position: 50% 20%; filter: saturate(0.8) brightness(0.95) contrast(1.06); }
+.c09--2 { --janela-h: 560px; } .c09--2 .c09__foto { object-position: 50% 40%; }
+.c09--3 { --janela-h: 700px; } .c09--3 .c09__foto { object-position: 50% 14%; }
+.c09--4 { --janela-h: 640px; } .c09--4 .c09__foto { left: -420px; right: auto; width: 1600px; object-position: 50% 30%; }
+.c09--5 { --janela-h: 520px; } .c09--5 .c09__foto { object-position: 50% 52%; }
+
+.c09__luz { --luz-fria-a: 0.08; --luz-quente-a: 0.18; }
+.c09--2 .c09__luz, .c09--4 .c09__luz { --luz-quente: 100% 80%; }
+.c09--3 .c09__luz, .c09--5 .c09__luz { --luz-quente: 0% 80%; }
+
+/* Preço dentro do carrossel: menor que no 08, alinhado à esquerda da grelha. */
+.c09__preco { --preco: 210px; justify-items: start; margin-top: 34px; }
+.c09__preco .bf-preco__condicao { margin-top: 20px; font-size: 30px; }
+.c09__preco--fecho { --preco: 230px; margin-top: 26px; }
+
+/* "Sim!" aceso; "Não!" em branco (é a resposta à pergunta, não uma vantagem). */
+.c09__resposta { margin: 18px 0 6px; font-family: var(--fonte-titulo); font-size: 190px; font-weight: 800; line-height: 0.9; letter-spacing: -0.03em; text-transform: uppercase; color: var(--cor-amarelo); text-shadow: 0 0 0.2em rgb(var(--luz-quente-rgb) / 0.35); }
+.c09__resposta--nao { color: var(--cor-branco); text-shadow: none; margin-bottom: 30px; }
+
+.c09__fecho { --t: 82px; }
+.c09__curso { margin-top: 16px; font-size: 27px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(255 255 255 / 0.85); }
+.c09__acoes { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: 100%; margin-top: 30px; }
+.c09__acoes .bf-cta { font-size: 30px; }

@@ -1,0 +1,18 @@
+/* s09 — Lançamento (27/11). Mesma linguagem do 07: preto, preço aceso no cartão de vidro, condição colada ao preço.
+   Grade e papéis de texto comuns em campanha.css (.bf-story…); aqui só o que é desta peça. */
+
+.s09__luz { --luz-quente: 50% 52%; --luz-quente-a: 0.26; --luz-fria: 50% 0%; --luz-fria-a: 0.18; }
+.s09--preco .s09__horizonte { --horizonte: 58%; }
+.s09__chegou { font-size: 96px; }
+.s09__acesa { color: var(--cor-amarelo); text-shadow: 0 0 0.16em rgb(var(--luz-quente-rgb) / 0.45); }
+.s09--chegou .s09__oferta { --preco: 300px; }
+.s09__condicao-especial { font-size: 100px; }
+.s09--preco .s09__oferta { --preco: 380px; padding-top: 44px; }
+.s09--preco .s09__corpo { gap: 60px; }
+.s09__anel { --anel: 180px; }
+.s09__homologada { font-size: 104px; }
+.s09__horas { font-size: 56px; font-weight: 760; color: var(--cor-amarelo); }
+.s09__invista { font-size: 80px; }
+.s09--inscricao .s09__corpo { gap: 28px; }
+.s09--inscricao .s09__oferta { --preco: 240px; padding-top: 30px; }
+.s09__autocolante--link { --autocolante: 160px; width: 100%; }

@@ -1,0 +1,14 @@
+{
+  "nome": "sala-de-aula",
+  "objetivo": "EXEMPLO de spec: fundo fotográfico para uma peça institucional (não usado nas peças demo).",
+  "perfil": "exploracao",
+  "prompt": "Editorial documentary photograph of a small vocational classroom workshop seen from a low angle, afternoon window light, two students working with their hands at a wooden workbench, shallow depth of field, muted cool palette with a single warm yellow object, generous empty wall area in the upper half for typography, natural skin tones, no staged smiles.",
+  "referencias": [
+    {
+      "arquivo": "assets/aprovados/textura-papel.png",
+      "finalidade": "textura e granulação do papel (tratamento), não composição",
+      "origem": "asset aprovado da campanha (gerado por código)"
+    }
+  ],
+  "n": 2
+}

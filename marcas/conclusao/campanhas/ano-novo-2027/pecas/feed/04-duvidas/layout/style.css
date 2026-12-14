@@ -1,0 +1,66 @@
+/* Informativo — legível primeiro. Grade firme, uma ideia por página, ritmo constante entre slides. */
+
+.informativo__area {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto;
+  row-gap: var(--respiro);
+}
+
+.informativo__topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 18px;
+  border-bottom: var(--fio) solid currentColor;
+  font-size: var(--t-micro);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.informativo__contador { font-variant-numeric: tabular-nums; letter-spacing: 0.04em; }
+
+.informativo__titulo {
+  align-self: end;
+  font-family: var(--fonte-titulo);
+  font-size: var(--t-titulo);
+  font-weight: 750;
+  font-stretch: 80%;
+  line-height: 0.96;
+  letter-spacing: -0.015em;
+}
+
+.informativo__lead,
+.informativo__texto {
+  max-width: 27ch;
+  font-size: var(--t-texto);
+  line-height: 1.32;
+}
+
+.informativo__subtitulo {
+  align-self: end;
+  font-family: var(--fonte-titulo);
+  font-size: 76px;
+  font-weight: 700;
+  font-stretch: 85%;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.informativo__cta {
+  justify-self: start;
+  padding: 22px 30px 24px;
+  background: var(--cor-destaque);
+  color: var(--cor-sobre-destaque);
+  font-size: var(--t-legenda);
+  font-weight: 650;
+  border-radius: var(--raio);
+}
+
+.informativo--unico .informativo__area { grid-template-rows: auto 1fr auto; }
+.informativo--unico .informativo__serie { font-size: var(--t-micro); font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+
+.informativo--capa { background: var(--cor-tinta); color: var(--cor-fundo); }
+
+:where(body[data-formato="story"]) .informativo__titulo { font-size: 112px; }

@@ -1,0 +1,7 @@
+/* s03 — Sondagem (19/11). Pergunta e zona livre para o autocolante de sondagem.
+   Grade e papéis de texto comuns em campanha.css (.bf-story…); aqui só o que é desta peça. */
+
+.s03__luz { --luz-quente: 0% 55%; --luz-quente-a: 0.2; --luz-fria: 100% 0%; }
+.s03__pergunta { font-size: 96px; }
+.s03__linha { width: 560px; margin-left: -64px; }
+.s03__autocolante--sondagem { --autocolante: 380px; width: 100%; }

@@ -1,0 +1,13 @@
+/* s11 — Reforço (29/11). Condições e razões; mesma linguagem do lançamento.
+   Grade e papéis de texto comuns em campanha.css (.bf-story…); aqui só o que é desta peça. */
+
+.s11--condicoes .s11__luz { --luz-quente: 50% 62%; --luz-quente-a: 0.26; --luz-fria: 50% 0%; --luz-fria-a: 0.18; }
+.s11--invista .s11__luz { --luz-quente: 0% 40%; --luz-quente-a: 0.18; --luz-fria: 100% 100%; --luz-fria-a: 0.18; }
+.s11__pergunta { font-size: 88px; }
+.s11--condicoes .s11__oferta { --preco: 330px; }
+.s11__invista { font-size: 92px; }
+.s11__lista { list-style: none; display: grid; width: 100%; padding: 14px 40px; }
+.s11__lista li { display: flex; align-items: center; gap: 24px; padding: 26px 0; font-size: 42px; font-weight: 500; }
+.s11__lista li + li { border-top: 2px solid var(--cor-suave); }
+.s11__preco { font-weight: 800; color: var(--cor-amarelo); }
+.s11__autocolante--link { --autocolante: 180px; width: 100%; }

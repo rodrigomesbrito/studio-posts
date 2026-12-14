@@ -1,0 +1,21 @@
+# Dependências
+node_modules/
+
+# Segredos — nunca versionar
+.env
+.env.*
+!.env.example
+
+# Arquivos regeneráveis (npm run previa / npm run painel)
+previews/
+painel.html
+
+# Cópias de versões anteriores das peças (ficam só na máquina de cada um)
+versoes/
+
+# Sistema
+.DS_Store
+*.log
+
+# Ferramentas locais
+.serena/

@@ -1,0 +1,7 @@
+Plano anterior (briefing completo de 2026-11-03), substituído pelo briefing definitivo em 2026-11-04.
+
+- stories/        12 conjuntos diários de Stories (25 ecrãs) do plano anterior — layouts e briefings, só para consulta.
+- previews/       prévias desses Stories e do feed antes da renumeração (06→07, 07→08, 08→10).
+- manifesto-stories-anteriores.json   registo das publicações retiradas do manifesto.
+
+Nada daqui entra na campanha. As peças em vigor estão em pecas/ e no manifesto.json.

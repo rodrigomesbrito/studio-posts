@@ -1,0 +1,17 @@
+{
+  "versao": 1,
+  "tipo": "avulsos",
+  "marca": "demo",
+  "id": "avulsos",
+  "nome": "Posts avulsos — Escola Demo (fictícia)",
+  "criadoEm": "2026-11-03T14:09:42.844Z",
+  "documentos": {
+    "dadosAprovados": "dados-aprovados.md"
+  },
+  "orcamento": {
+    "limiteUSD": 20
+  },
+  "fases": [],
+  "assets": [],
+  "publicacoes": []
+}

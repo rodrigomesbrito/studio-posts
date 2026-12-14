@@ -1,0 +1,17 @@
+{
+  "versao": 1,
+  "tipo": "avulsos",
+  "marca": "conclusao",
+  "id": "avulsos",
+  "nome": "Posts avulsos — Conclusão — Estudos e Formação",
+  "criadoEm": "2026-11-03T14:16:52.311Z",
+  "documentos": {
+    "dadosAprovados": "dados-aprovados.md"
+  },
+  "orcamento": {
+    "limiteUSD": 20
+  },
+  "fases": [],
+  "assets": [],
+  "publicacoes": []
+}

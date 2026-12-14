@@ -1,0 +1,20 @@
+/* 04 — Homologada pela ACT (v3, 2026-11-18). Credibilidade primeiro: anel com visto e título; depois a prova
+   (540 horas e a divisão 420/120) num cartão de vidro. Homologação só em texto, sem logótipo da ACT. */
+
+.p04__foto {
+  inset: -60px -170px auto auto; width: 760px; height: 760px; object-position: 50% 82%;
+  -webkit-mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
+          mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
+  opacity: 0.85;
+}
+.p04__luz { --luz-quente: 80% 22%; --luz-quente-a: 0.16; --luz-fria: 0% 0%; --luz-fria-a: 0.2; }
+
+.p04__anel { --anel: 120px; margin-bottom: 34px; }
+.p04__titulo { --t: 104px; max-width: 7.4em; text-shadow: 0 4px 30px rgb(10 22 40 / 0.6); }
+.p04__apoio { max-width: 21em; }
+
+.p04__cartao { width: 100%; margin-top: 40px; padding: 38px 44px 34px; }
+.p04__numero { --numero: 190px; margin-bottom: 30px; }
+.p04__cta { font-size: 25px; }
+.p04 .bf-requisito { font-size: 27px; padding: 14px 22px 15px 16px; }
+.p04 .bf-requisito .bf-check { font-size: 32px; }

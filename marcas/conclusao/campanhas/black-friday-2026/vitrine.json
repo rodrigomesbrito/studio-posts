@@ -1,0 +1,29 @@
+{
+  "perfil": { "nome": "Conclusão — Estudos e Formação", "utilizador": "conclusao" },
+  "aviso": "Pré-visualização para aprovação. Fotografias de exploração e preços sujeitos a validação; nada aqui está publicado.",
+  "titulos": {
+    "01-teaser": "Black Friday está a chegar",
+    "02-cinco-razoes": "5 razões para investir no TSST",
+    "03-nao-se-improvisa": "Segurança não se improvisa",
+    "04-homologacao-act": "Formação homologada pela ACT",
+    "05-antes-de-se-inscrever": "Tudo sobre o curso TSST",
+    "06-para-si": "O curso TSST é para si?",
+    "07-e-amanha": "É amanhã!",
+    "08-lancamento-499": "Black Friday: 499 €",
+    "09-duvidas": "Dúvidas antes da inscrição?",
+    "10-ultimo-dia": "Último dia: 499 €",
+    "s01-teaser": "Aquecimento",
+    "s02-sondagem-licenciatura": "Interação — sondagem",
+    "s03-cinco-razoes": "Benefícios",
+    "s04-sondagem-curso": "Interação — sondagem",
+    "s05-nao-se-improvisa": "Autoridade",
+    "s06-homologacao": "Credibilidade",
+    "s07-como-funciona": "Informação",
+    "s08-para-si": "Qualificação",
+    "s09-e-amanha": "Antecipação",
+    "s10-lancamento": "Lançamento",
+    "s11-esclarecimento": "Esclarecimento",
+    "s12-reforco": "Reforço",
+    "s13-ultimo-dia": "Encerramento"
+  }
+}

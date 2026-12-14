@@ -1,0 +1,20 @@
+/* Linguagem visual da campanha Ano Novo 2027.
+   Herda marca.css.
+   Estado: PONTO DE PARTIDA (2026-12-14). Clara, com o azul da Conclusão como cor principal; sem fundo escuro.
+   Os valores finais e os elementos recorrentes entram aqui depois de a landing page e o post 01 (peça-piloto)
+   serem aprovados. Ver campanha.md › Direção de arte. */
+
+:root {
+  /* Paleta */
+  --cor-azul: #2d9de1;         /* azul do logótipo e da loja online */
+  --cor-azul-escuro: #14608f;  /* títulos e texto sobre claro */
+  --cor-azul-claro: #eaf5fc;   /* fundos suaves e cartões */
+  --cor-branco: #ffffff;
+  --cor-tinta: #343434;        /* cinzento das letras do logótipo */
+
+  /* Papéis usados pelos templates da base */
+  --cor-fundo: var(--cor-branco);
+  --cor-destaque: var(--cor-azul);
+  --cor-sobre-destaque: #ffffff;
+  --cor-suave: var(--cor-azul-claro);
+}

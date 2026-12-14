@@ -1,0 +1,66 @@
+/* Institucional — editorial e sereno. A serifa carrega a voz; o resto fica discreto. */
+
+.institucional {
+  --altura-imagem: 54%;
+}
+
+.institucional__imagem {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: var(--altura-imagem);
+  background: var(--cor-suave);
+  overflow: hidden;
+}
+
+.institucional__texto {
+  top: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 22px;
+}
+
+.institucional__sobretitulo {
+  font-size: var(--t-micro);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cor-apoio);
+}
+
+.institucional__titulo {
+  font-family: var(--fonte-editorial);
+  font-size: 86px;
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.018em;
+}
+
+.institucional__apoio {
+  max-width: 30ch;
+  font-size: var(--t-legenda);
+  line-height: 1.4;
+  color: var(--cor-apoio);
+}
+
+.institucional__assinatura {
+  margin-top: 14px;
+  padding-top: 20px;
+  border-top: 1px solid currentColor;
+  font-size: var(--t-micro);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+/* Variante sem imagem: citação ocupando a página. */
+.institucional--citacao .institucional__texto { top: max(var(--margem), var(--seguro-topo)); grid-template-rows: 1fr auto auto auto; }
+.institucional--citacao .institucional__sobretitulo { align-self: start; }
+.institucional--citacao .institucional__titulo { font-size: 104px; font-style: italic; line-height: 1; }
+
+:where(body[data-formato="story"]) .institucional { --altura-imagem: 56%; }
+:where(body[data-formato="story"]) .institucional__titulo { font-size: 92px; }
+
+/* — Ajustes desta peça — */
+/* Foto ocupa 60%; enquadramento puxado para as mãos e a bancada. */
+.institucional { --altura-imagem: 60%; }
+.institucional .foto { object-position: 50% 53%; }
+.institucional__titulo { font-size: 80px; }

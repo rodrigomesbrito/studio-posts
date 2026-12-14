@@ -1,0 +1,21 @@
+/* 10 — Último dia (v3, 2026-11-18). Urgência com a linguagem da segurança: fita amarela e preta "Termina hoje ·
+   30 novembro" a atravessar a peça; "Último dia!" enorme; 499 € aceso com a condição colada. */
+
+/* A linha de luz da foto desce até à altura da linha do cartão do preço (como no 08): uma só linha na peça.
+   O topo da foto dissolve-se no preto, por baixo do cabeçalho e da fita. */
+.p10__foto { object-position: 50% 0%; transform: translateY(243px); filter: brightness(0.85);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 260px); mask-image: linear-gradient(to bottom, transparent 0, #000 260px); }
+.p10__escurecer { position: absolute; inset: 0; background: linear-gradient(to bottom, rgb(7 9 13 / 0.8) 0%, rgb(7 9 13 / 0.25) 45%, rgb(7 9 13 / 0.4) 70%, rgb(7 9 13 / 0.92) 100%); }
+.p10__luz { --luz-quente: 50% 70%; --luz-quente-a: 0.3; --luz-fria: 50% 0%; --luz-fria-a: 0.1; }
+
+.p10__fita { top: 218px; --fita-angulo: -5deg; z-index: 1; }
+
+.p10__grelha { z-index: 2; }
+.p10__corpo { align-self: end; display: grid; justify-items: center; text-align: center; padding-bottom: 6px; }
+.p10__titulo { --t: 138px; }
+.p10__curso { margin-top: 16px; font-size: 27px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(255 255 255 / 0.85); }
+/* Preço no cartão escuro do 08 (pedido do usuário, 2026-11-18): 499 € aceso, condição na faixa branca que fecha
+   o cartão, linha de luz a atravessar a peça por trás. */
+.p10__horizonte { margin-top: 40px; --horizonte: 50%; }
+.p10__oferta { --oferta-largura: 840px; --preco: 300px; padding-top: 44px; }
+.p10__cta { font-size: 30px; }

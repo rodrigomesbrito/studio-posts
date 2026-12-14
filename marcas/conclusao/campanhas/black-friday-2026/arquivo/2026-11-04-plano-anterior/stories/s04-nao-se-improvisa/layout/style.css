@@ -1,0 +1,10 @@
+/* s04 — Não se improvisa (20/11). Coerente com o post 03; ecrã 2 com zona para o autocolante de link.
+   Grade e papéis de texto comuns em campanha.css (.bf-story…); aqui só o que é desta peça. */
+
+.s04--titulo .s04__luz { --luz-quente: 100% 50%; --luz-quente-a: 0.2; --luz-fria: 0% 0%; }
+.s04--link .s04__luz { --luz-quente: 0% 100%; --luz-quente-a: 0.2; --luz-fria: 100% 0%; }
+.s04__titulo { font-size: 112px; }
+.s04__linha { justify-self: end; width: 600px; margin-right: -64px; }
+.s04__trio { display: grid; gap: 14px; font-size: 64px; line-height: 1; }
+.s04__pergunta { font-size: 84px; }
+.s04__autocolante--link { --autocolante: 200px; width: 100%; }

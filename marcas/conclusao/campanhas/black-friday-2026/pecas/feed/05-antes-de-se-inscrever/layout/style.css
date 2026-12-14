@@ -1,0 +1,59 @@
+/* 05 — Tudo sobre o curso TSST (v3, 2026-11-18). Mesma estrutura de carrossel do 02 (.bf-car em campanha.css):
+   uma pergunta por slide ("Pergunta 0X"), resposta curta e clara, foto em todos os slides. */
+
+.c05__capa { --t: 96px; max-width: 9em; }
+.c05--1 .c05__foto { object-position: 62% 20%; --fusao-inicio: 34%; --fusao-fim: 70%; }
+
+.c05--2 .c05__foto { object-position: 60% 20%; --fusao-inicio: 24%; --fusao-fim: 52%; }
+.c05--3 .c05__foto { object-position: 50% 0%; --fusao-inicio: 22%; --fusao-fim: 50%; }
+.c05--4 .c05__foto { object-position: 70% 10%; --fusao-inicio: 14%; --fusao-fim: 40%; }
+.c05--5 .c05__foto { object-position: 50% 30%; --fusao-inicio: 18%; --fusao-fim: 46%; }
+.c05--6 .c05__foto { object-position: 50% 30%; --fusao-inicio: 30%; --fusao-fim: 62%; }
+.c05--7 .c05__foto { object-position: 66% 20%; --fusao-inicio: 30%; --fusao-fim: 64%; }
+
+.c05__luz { --luz-fria-a: 0.16; --luz-quente-a: 0.14; }
+.c05--2 .c05__luz, .c05--4 .c05__luz, .c05--6 .c05__luz { --luz-quente: 100% 80%; }
+.c05--3 .c05__luz, .c05--5 .c05__luz, .c05--7 .c05__luz { --luz-quente: 0% 80%; }
+
+.c05__lista { margin-top: 36px; }
+.c05__lista li { font-size: 36px; }
+
+.c05__numero { margin: 36px 0 30px; }
+
+/* "Sim!": resposta curta, cheia e acesa. */
+.c05__sim {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  margin-top: 26px;
+  font-family: var(--fonte-titulo);
+  font-size: 190px;
+  font-weight: 780;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  color: var(--cor-amarelo);
+  text-shadow: 0 0 0.2em rgb(var(--luz-quente-rgb) / 0.35);
+}
+.c05__anel { --anel: 140px; }
+.c05__apoio { margin-top: 20px; }
+
+.c05__fecho { --t: 84px; }
+.c05__acoes { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: 100%; margin-top: 40px; }
+.c05__acoes .bf-cta { font-size: 30px; }
+
+/* Fotos de banco (2026-11-18): janela no topo, enquadrada por slide. */
+.c05--1 { --janela-h: 900px; } .c05--1 .c05__foto { object-position: 50% 32%; }
+.c05--4 { --janela-h: 660px; } .c05--4 .c05__foto { object-position: 50% 34%; }
+.c05--5 { --janela-h: 660px; } .c05--5 .c05__foto { object-position: 50% 30%; }
+.c05--6 { --janela-h: 740px; } .c05--6 .c05__foto { object-position: 50% 16%; }
+.c05--7 { --janela-h: 840px; } .c05--7 .c05__foto { object-position: 50% 36%; }
+.c05--1 .c05__foto, .c05--4 .c05__foto, .c05--5 .c05__foto, .c05--6 .c05__foto, .c05--7 .c05__foto { --fusao-inicio: 48%; --fusao-fim: 98%; }
+.c05--6 .c05__foto { filter: saturate(0.8) brightness(1.2) contrast(1.05); }
+.c05--5 .c05__foto { filter: saturate(0.8) brightness(1.02) contrast(1.06); }
+
+/* Imagens do usuário (2026-11-18). Capa: retrato da técnica, rosto no terço superior. */
+.c05--1 { --janela-h: 920px; } .c05--1 .c05__foto { object-position: 50% 10%; filter: saturate(0.72) brightness(0.88) contrast(1.06); }
+/* Slide 5: briefing de segurança em obra. Foto alargada e encostada à esquerda para o quadro com texto ficar fora da arte. */
+.c05--5 { --janela-h: 700px; }
+.c05--5 .c05__foto { left: -40px; right: auto; width: 1520px; object-position: 30% 40%; filter: saturate(0.72) brightness(0.9) contrast(1.06); }

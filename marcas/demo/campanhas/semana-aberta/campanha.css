@@ -1,0 +1,6 @@
+/* Linguagem visual da campanha Semana Aberta (demonstração).
+   Herda marca.css. Escala tipográfica um pouco mais pesada: campanha de convite, não de marca. */
+
+:root {
+  --t-titulo: 100px;
+}

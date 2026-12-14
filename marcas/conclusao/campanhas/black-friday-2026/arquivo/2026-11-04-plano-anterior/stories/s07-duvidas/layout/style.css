@@ -1,0 +1,10 @@
+/* s07 — Dúvidas (25/11). Simples e próximo; ecrã 2 com zona para a caixa de perguntas.
+   Grade e papéis de texto comuns em campanha.css (.bf-story…); aqui só o que é desta peça. */
+
+.s07--duvidas .s07__luz { --luz-quente: 0% 70%; --luz-quente-a: 0.2; --luz-fria: 100% 0%; }
+.s07--perguntas .s07__luz { --luz-quente: 100% 30%; --luz-quente-a: 0.16; --luz-fria: 0% 100%; }
+.s07__titulo { font-size: 124px; }
+.s07__linha { width: 600px; margin-left: -64px; }
+.s07__texto { font-size: 48px; }
+.s07__pergunta { font-size: 100px; }
+.s07__autocolante--perguntas { --autocolante: 480px; width: 100%; }

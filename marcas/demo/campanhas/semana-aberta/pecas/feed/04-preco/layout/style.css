@@ -1,0 +1,62 @@
+/* Promocional — campo de cor cheio, tipo largo e pesado, oferta inconfundível. */
+
+.promocional {
+  background: var(--cor-destaque);
+  color: var(--cor-sobre-destaque);
+}
+
+.promocional__area {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  row-gap: var(--respiro);
+}
+
+.promocional__selo {
+  justify-self: start;
+  padding: 10px 16px 12px;
+  border: var(--fio) solid currentColor;
+  font-size: var(--t-micro);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.promocional__titulo {
+  font-family: var(--fonte-titulo);
+  font-size: 88px;
+  font-weight: 800;
+  font-stretch: 112%;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+}
+
+.promocional__oferta { align-self: center; display: grid; gap: 14px; }
+
+.promocional__valor {
+  font-family: var(--fonte-titulo);
+  font-size: 190px;
+  font-weight: 850;
+  font-stretch: 70%;
+  line-height: 0.85;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.promocional__detalhe { font-size: var(--t-texto); max-width: 24ch; }
+
+.promocional__rodape { display: grid; gap: 22px; }
+
+.promocional__cta {
+  justify-self: start;
+  padding: 24px 34px 26px;
+  background: var(--cor-sobre-destaque);
+  color: var(--cor-destaque);
+  font-size: var(--t-legenda);
+  font-weight: 750;
+  letter-spacing: 0.02em;
+  border-radius: var(--raio);
+}
+
+.promocional__condicoes { font-size: var(--t-micro); line-height: 1.35; opacity: 0.85; max-width: 46ch; }
+
+body[data-formato="story"] .promocional__titulo { font-size: 104px; }
+body[data-formato="story"] .promocional__valor { font-size: 230px; }

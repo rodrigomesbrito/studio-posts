@@ -1,0 +1,10 @@
+{
+  "nome": "teste-api-textura",
+  "objetivo": "Teste real da API (2/2): edição com imagem de referência (endpoint images.edit, multipart).",
+  "perfil": "exploracao",
+  "prompt": "Use the reference only for its paper grain and tactile texture. Create a flat-lay photograph of an open student notebook on a desk with a yellow highlighter, top-down view, soft diffuse daylight, cool grey-blue paper tones, lots of empty space on the right side.",
+  "referencias": [
+    { "arquivo": "assets/aprovados/textura-papel.png", "finalidade": "textura e granulação do papel (tratamento), não composição", "origem": "asset aprovado da campanha demo (gerado por código)" }
+  ],
+  "n": 1
+}

@@ -1,0 +1,12 @@
+/* s11-esclarecimento — Esclarecimento (28/11): acompanha o carrossel 09.
+   Padrão v3 dos Stories (2026-11-18): sistema comum em campanha.css (.bf-st…); aqui só o que é desta peça. */
+
+.s11--1 .s11__foto { transform: translateY(32px) scale(1.04); }
+.s11--2 { --janela-h: 920px; }
+.s11--2 .s11__foto { object-position: 50% 20%; }
+
+.s11__pergunta { --t: 100px; }
+.s11__resposta { margin-top: 40px; font-size: 38px; }
+.s11__resposta .bf-check { font-size: 42px; }
+.s11__como { --t: 92px; }
+.s11__duvidas { --t: 92px; }

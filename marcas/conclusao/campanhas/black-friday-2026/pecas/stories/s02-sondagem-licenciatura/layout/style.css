@@ -1,0 +1,8 @@
+/* s02-sondagem-licenciatura — Interação (18/11): pergunta e zona da sondagem.
+   Padrão v3 dos Stories (2026-11-18): sistema comum em campanha.css (.bf-st…); aqui só o que é desta peça. */
+
+.s02--1 { --janela-h: 1060px; }
+.s02--1 .s02__foto { object-position: 50% 40%; }
+
+.s02__pergunta { --t: 100px; }
+.s02__tem { display: block; font-size: 1.35em; line-height: 0.9; }

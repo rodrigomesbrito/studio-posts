@@ -1,0 +1,8 @@
+{
+  "nome": "teste-api-sala",
+  "objetivo": "Teste real da API (1/2): geração simples em tamanho 4:5 personalizado. Foto para validar o diagnóstico com <img> numa peça demo.",
+  "perfil": "exploracao",
+  "prompt": "Editorial documentary photograph of a small vocational training workshop, seen from a low angle, soft afternoon window light from the left, two adult students working with their hands at a wooden workbench, shallow depth of field, muted cool palette with a single warm yellow object, generous empty wall area in the upper third, natural skin tones, no staged smiles.",
+  "tamanho": "1024x1280",
+  "n": 1
+}

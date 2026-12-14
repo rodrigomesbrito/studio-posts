@@ -1,0 +1,37 @@
+{
+  "_nota": "Formatos de saída. Para criar um formato novo, adicione uma entrada; o CSS de dimensões é gerado a partir daqui.",
+  "formatos": {
+    "feed": {
+      "nome": "Post para feed",
+      "largura": 1080,
+      "altura": 1350,
+      "pasta": "feed",
+      "prefixoId": "",
+      "arquivo": "post",
+      "paginas": { "minimo": 1, "maximo": 1 }
+    },
+    "carrossel": {
+      "nome": "Carrossel",
+      "largura": 1080,
+      "altura": 1350,
+      "pasta": "feed",
+      "prefixoId": "",
+      "arquivo": "slide",
+      "paginas": { "minimo": 2, "maximo": 20 },
+      "paginasPadrao": 5
+    },
+    "story": {
+      "nome": "Story",
+      "largura": 1080,
+      "altura": 1920,
+      "pasta": "stories",
+      "prefixoId": "s",
+      "arquivo": "story",
+      "paginas": { "minimo": 1, "maximo": 10 },
+      "areaSegura": { "topo": 250, "base": 340, "laterais": 64 }
+    }
+  },
+  "render": {
+    "timeoutMs": 30000
+  }
+}

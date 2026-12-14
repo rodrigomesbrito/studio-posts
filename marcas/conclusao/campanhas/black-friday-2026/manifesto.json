@@ -1,0 +1,2103 @@
+{
+  "versao": 1,
+  "tipo": "campanha",
+  "marca": "conclusao",
+  "id": "black-friday-2026",
+  "nome": "Black Friday 2026",
+  "criadoEm": "2026-11-03T14:16:53.215Z",
+  "documentos": {
+    "campanha": "campanha.md",
+    "planoEditorial": "plano-editorial.md",
+    "dadosAprovados": "dados-aprovados.md"
+  },
+  "orcamento": {
+    "limiteUSD": 20
+  },
+  "fases": [
+    "interesse",
+    "confianca",
+    "lancamento",
+    "conversao"
+  ],
+  "assets": [],
+  "publicacoes": [
+    {
+      "id": "01-teaser",
+      "formato": "feed",
+      "familia": "teaser",
+      "caminho": "pecas/feed/01-teaser",
+      "fase": "interesse",
+      "data": "2026-11-18",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "inicio-oferta",
+          "requisito-acesso"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:11.407Z",
+          "hash": "2a5e100bb8570338a9419860f1b12aa26b0ec24b19ed056d7a3c235a3d0c9dd2",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:17:05.305Z",
+          "hash": "2a5e100bb8570338a9419860f1b12aa26b0ec24b19ed056d7a3c235a3d0c9dd2"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:17:06.081Z",
+          "hash": "2a5e100bb8570338a9419860f1b12aa26b0ec24b19ed056d7a3c235a3d0c9dd2"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:17:09.885Z",
+          "hash": "2a5e100bb8570338a9419860f1b12aa26b0ec24b19ed056d7a3c235a3d0c9dd2",
+          "arquivos": [
+            "final/post.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T19:56:57.119Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T20:03:20.774Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:05.907Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:06.553Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T17:59:38.928Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:17:04.405Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:17:05.305Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:17:06.083Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:17:09.885Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "02-cinco-razoes",
+      "formato": "carrossel",
+      "familia": "informativo",
+      "caminho": "pecas/feed/02-cinco-razoes",
+      "fase": "interesse",
+      "data": "2026-11-19",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "duracao",
+          "homologacao",
+          "requisito-acesso",
+          "conteudos",
+          "link-curso"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:15.589Z",
+          "hash": "4be119eb72e8e16dd5d804792e9e85e2806cb852f818572ebf5b18714b1ad3df",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:17:19.896Z",
+          "hash": "4be119eb72e8e16dd5d804792e9e85e2806cb852f818572ebf5b18714b1ad3df"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:17:21.591Z",
+          "hash": "4be119eb72e8e16dd5d804792e9e85e2806cb852f818572ebf5b18714b1ad3df"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:17:37.240Z",
+          "hash": "4be119eb72e8e16dd5d804792e9e85e2806cb852f818572ebf5b18714b1ad3df",
+          "arquivos": [
+            "final/slide-01.png",
+            "final/slide-02.png",
+            "final/slide-03.png",
+            "final/slide-04.png",
+            "final/slide-05.png",
+            "final/slide-06.png",
+            "final/slide-07.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T19:56:57.919Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T21:39:28.855Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:07.378Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:08.056Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T17:59:44.170Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:17:17.211Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:17:19.897Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:17:21.594Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:17:37.240Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "03-nao-se-improvisa",
+      "formato": "feed",
+      "familia": "institucional",
+      "caminho": "pecas/feed/03-nao-se-improvisa",
+      "fase": "confianca",
+      "data": "2026-11-20",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "requisito-acesso",
+          "link-curso"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:16.853Z",
+          "hash": "8b9bedc4cc6b263695b71b173d9f30a3d9add3957928c895008a0113871f54d6",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:17:40.458Z",
+          "hash": "8b9bedc4cc6b263695b71b173d9f30a3d9add3957928c895008a0113871f54d6"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:17:41.753Z",
+          "hash": "8b9bedc4cc6b263695b71b173d9f30a3d9add3957928c895008a0113871f54d6"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:17:45.986Z",
+          "hash": "8b9bedc4cc6b263695b71b173d9f30a3d9add3957928c895008a0113871f54d6",
+          "arquivos": [
+            "final/post.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T19:56:58.687Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T21:41:30.876Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:08.990Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:09.799Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T17:59:45.501Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:17:39.472Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:17:40.458Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:17:41.755Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:17:45.986Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "04-homologacao-act",
+      "formato": "feed",
+      "familia": "institucional",
+      "caminho": "pecas/feed/04-homologacao-act",
+      "fase": "confianca",
+      "data": "2026-11-23",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "homologacao",
+          "duracao",
+          "requisito-acesso",
+          "link-curso"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:18.053Z",
+          "hash": "b7c9cf87ebdefe4b8645be3f78e3e7ae8ce113390110d946d6d8a2493733272c",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:17:48.227Z",
+          "hash": "b7c9cf87ebdefe4b8645be3f78e3e7ae8ce113390110d946d6d8a2493733272c"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:17:48.867Z",
+          "hash": "b7c9cf87ebdefe4b8645be3f78e3e7ae8ce113390110d946d6d8a2493733272c"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:17:51.980Z",
+          "hash": "b7c9cf87ebdefe4b8645be3f78e3e7ae8ce113390110d946d6d8a2493733272c",
+          "arquivos": [
+            "final/post.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T19:56:59.578Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T21:41:34.976Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:10.586Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:11.288Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T17:59:46.940Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:17:47.315Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:17:48.227Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:17:48.868Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:17:51.980Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "05-antes-de-se-inscrever",
+      "formato": "carrossel",
+      "familia": "informativo",
+      "caminho": "pecas/feed/05-antes-de-se-inscrever",
+      "fase": "confianca",
+      "data": "2026-11-24",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "requisito-acesso",
+          "regime",
+          "duracao",
+          "conteudos",
+          "homologacao",
+          "link-curso"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:22.037Z",
+          "hash": "3ffa101dc459280547ef7972d9cf87032e9ab77e59c20e8a1261fddc9cc51e31",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:17:53.884Z",
+          "hash": "3ffa101dc459280547ef7972d9cf87032e9ab77e59c20e8a1261fddc9cc51e31"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:17:54.720Z",
+          "hash": "3ffa101dc459280547ef7972d9cf87032e9ab77e59c20e8a1261fddc9cc51e31"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:18:01.292Z",
+          "hash": "3ffa101dc459280547ef7972d9cf87032e9ab77e59c20e8a1261fddc9cc51e31",
+          "arquivos": [
+            "final/slide-01.png",
+            "final/slide-02.png",
+            "final/slide-03.png",
+            "final/slide-04.png",
+            "final/slide-05.png",
+            "final/slide-06.png",
+            "final/slide-07.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T19:57:00.343Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T20:03:26.140Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:12.493Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:13.370Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T17:59:51.701Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:17:53.106Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:17:53.885Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:17:54.721Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:18:01.292Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "06-para-si",
+      "formato": "carrossel",
+      "familia": "informativo",
+      "caminho": "pecas/feed/06-para-si",
+      "fase": "confianca",
+      "data": "2026-11-25",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "requisito-acesso",
+          "conteudos",
+          "duracao",
+          "link-curso"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:25.343Z",
+          "hash": "7a138e569d60bd3bde78042f3aed6cfbab72f2eadc706db4d73a3684686d6da4",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:18:03.442Z",
+          "hash": "7a138e569d60bd3bde78042f3aed6cfbab72f2eadc706db4d73a3684686d6da4"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:18:04.139Z",
+          "hash": "7a138e569d60bd3bde78042f3aed6cfbab72f2eadc706db4d73a3684686d6da4"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:18:09.150Z",
+          "hash": "7a138e569d60bd3bde78042f3aed6cfbab72f2eadc706db4d73a3684686d6da4",
+          "arquivos": [
+            "final/slide-01.png",
+            "final/slide-02.png",
+            "final/slide-03.png",
+            "final/slide-04.png",
+            "final/slide-05.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:26:24.881Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:36:34.749Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:14.214Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:15.211Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T17:59:55.137Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:18:02.721Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:18:03.442Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:18:04.141Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:18:09.150Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "07-e-amanha",
+      "formato": "feed",
+      "familia": "teaser",
+      "caminho": "pecas/feed/07-e-amanha",
+      "fase": "lancamento",
+      "data": "2026-11-26",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "inicio-oferta",
+          "requisito-acesso"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:26.708Z",
+          "hash": "6fcc40e2a03fa86068f10186d22e73289d61fcdfe74f221ff31b4870936ef788",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:18:11.325Z",
+          "hash": "6fcc40e2a03fa86068f10186d22e73289d61fcdfe74f221ff31b4870936ef788"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:18:11.977Z",
+          "hash": "6fcc40e2a03fa86068f10186d22e73289d61fcdfe74f221ff31b4870936ef788"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:18:15.241Z",
+          "hash": "6fcc40e2a03fa86068f10186d22e73289d61fcdfe74f221ff31b4870936ef788",
+          "arquivos": [
+            "final/post.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T19:57:00.969Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T21:41:39.152Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-04T09:25:22.769Z",
+          "de": "em-producao",
+          "para": "em-producao",
+          "motivo": "renumerada de 06-e-amanha para 07-e-amanha (briefing definitivo de 2026-11-04)"
+        },
+        {
+          "em": "2026-11-18T17:59:16.149Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:16.775Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T17:59:56.557Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:18:10.560Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:18:11.325Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:18:11.978Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:18:15.241Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "08-lancamento-499",
+      "formato": "feed",
+      "familia": "promocional",
+      "caminho": "pecas/feed/08-lancamento-499",
+      "fase": "lancamento",
+      "data": "2026-11-27",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "preco-habitual",
+          "preco-black-friday",
+          "diferenca-precos",
+          "condicao-pagamento",
+          "requisito-acesso",
+          "homologacao",
+          "duracao",
+          "fim-oferta",
+          "iva-precos",
+          "validacao-precos",
+          "landing-page"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:28.209Z",
+          "hash": "dc29016a3fb30c44ed7af89a8cc6e3e5106bf320ec791f759c4285b9cb2bff67",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:18:17.532Z",
+          "hash": "dc29016a3fb30c44ed7af89a8cc6e3e5106bf320ec791f759c4285b9cb2bff67"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:18:18.418Z",
+          "hash": "dc29016a3fb30c44ed7af89a8cc6e3e5106bf320ec791f759c4285b9cb2bff67"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:18:21.843Z",
+          "hash": "dc29016a3fb30c44ed7af89a8cc6e3e5106bf320ec791f759c4285b9cb2bff67",
+          "arquivos": [
+            "final/post.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T19:57:02.343Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T20:03:30.627Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-04T09:25:22.762Z",
+          "de": "em-producao",
+          "para": "em-producao",
+          "motivo": "renumerada de 07-lancamento-499 para 08-lancamento-499 (briefing definitivo de 2026-11-04)"
+        },
+        {
+          "em": "2026-11-18T18:14:28.249Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:14:28.992Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:14:48.614Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:18:16.712Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:18:17.532Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:18:18.420Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:18:21.843Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "09-duvidas",
+      "formato": "carrossel",
+      "familia": "informativo",
+      "caminho": "pecas/feed/09-duvidas",
+      "fase": "conversao",
+      "data": "2026-11-28",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "preco-black-friday",
+          "condicao-pagamento",
+          "requisito-acesso",
+          "duracao",
+          "fim-oferta",
+          "iva-precos",
+          "validacao-precos",
+          "landing-page"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:32.304Z",
+          "hash": "553896b5213ea32d8878f690c9b8a6051324b5aaed02f35b00ec36ab7faa4137",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:18:24.371Z",
+          "hash": "553896b5213ea32d8878f690c9b8a6051324b5aaed02f35b00ec36ab7faa4137"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:18:25.174Z",
+          "hash": "553896b5213ea32d8878f690c9b8a6051324b5aaed02f35b00ec36ab7faa4137"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:18:30.526Z",
+          "hash": "553896b5213ea32d8878f690c9b8a6051324b5aaed02f35b00ec36ab7faa4137",
+          "arquivos": [
+            "final/slide-01.png",
+            "final/slide-02.png",
+            "final/slide-03.png",
+            "final/slide-04.png",
+            "final/slide-05.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:26:25.854Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:36:50.660Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T18:14:29.774Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:14:30.462Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:14:53.670Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:18:23.393Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:18:24.372Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:18:25.175Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:18:30.527Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "10-ultimo-dia",
+      "formato": "feed",
+      "familia": "promocional",
+      "caminho": "pecas/feed/10-ultimo-dia",
+      "fase": "conversao",
+      "data": "2026-11-30",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "preco-habitual",
+          "preco-black-friday",
+          "condicao-pagamento",
+          "requisito-acesso",
+          "homologacao",
+          "duracao",
+          "fim-oferta",
+          "iva-precos",
+          "validacao-precos",
+          "landing-page"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:33.750Z",
+          "hash": "c6c367e482a15137c2f4583d9f55fb18b835db6ce406bb733464b2796443fccf",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:18:32.594Z",
+          "hash": "c6c367e482a15137c2f4583d9f55fb18b835db6ce406bb733464b2796443fccf"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:18:33.255Z",
+          "hash": "c6c367e482a15137c2f4583d9f55fb18b835db6ce406bb733464b2796443fccf"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:18:36.461Z",
+          "hash": "c6c367e482a15137c2f4583d9f55fb18b835db6ce406bb733464b2796443fccf",
+          "arquivos": [
+            "final/post.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T19:57:03.206Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T21:41:43.435Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-04T09:25:22.753Z",
+          "de": "em-producao",
+          "para": "em-producao",
+          "motivo": "renumerada de 08-ultimo-dia para 10-ultimo-dia (briefing definitivo de 2026-11-04)"
+        },
+        {
+          "em": "2026-11-18T18:14:31.255Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:14:31.931Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:14:56.958Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:18:31.760Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:18:32.595Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:18:33.256Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:18:36.461Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s01-teaser",
+      "formato": "story",
+      "familia": "teaser",
+      "caminho": "pecas/stories/s01-teaser",
+      "fase": "interesse",
+      "data": "2026-11-18",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "inicio-oferta"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:35.884Z",
+          "hash": "a78993c48d9784c1da0960dffe8890d764566f3dcd6e21e348198bf8d6e75b6f",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:18:38.567Z",
+          "hash": "a78993c48d9784c1da0960dffe8890d764566f3dcd6e21e348198bf8d6e75b6f"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:18:39.299Z",
+          "hash": "a78993c48d9784c1da0960dffe8890d764566f3dcd6e21e348198bf8d6e75b6f"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:18:43.086Z",
+          "hash": "a78993c48d9784c1da0960dffe8890d764566f3dcd6e21e348198bf8d6e75b6f",
+          "arquivos": [
+            "final/story-01.png",
+            "final/story-02.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:26:52.902Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:29:40.963Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:17.514Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:18.226Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T17:59:58.541Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:18:37.803Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:18:38.567Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:18:39.300Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:18:43.087Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s02-sondagem-licenciatura",
+      "formato": "story",
+      "familia": "institucional",
+      "caminho": "pecas/stories/s02-sondagem-licenciatura",
+      "fase": "interesse",
+      "data": "2026-11-18",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:37.657Z",
+          "hash": "f3f76520d3f9ae36e3870aa3f779c7a7e1a83cbe34f31065284d1fb3ca21df6f",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:18:45.146Z",
+          "hash": "f3f76520d3f9ae36e3870aa3f779c7a7e1a83cbe34f31065284d1fb3ca21df6f"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:18:45.919Z",
+          "hash": "f3f76520d3f9ae36e3870aa3f779c7a7e1a83cbe34f31065284d1fb3ca21df6f"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:18:49.126Z",
+          "hash": "f3f76520d3f9ae36e3870aa3f779c7a7e1a83cbe34f31065284d1fb3ca21df6f",
+          "arquivos": [
+            "final/story.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:26:53.868Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:29:49.855Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:19.070Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:19.917Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:00:00.030Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:18:44.409Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:18:45.147Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:18:45.921Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:18:49.126Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s03-cinco-razoes",
+      "formato": "story",
+      "familia": "informativo",
+      "caminho": "pecas/stories/s03-cinco-razoes",
+      "fase": "interesse",
+      "data": "2026-11-19",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "requisito-acesso",
+          "regime"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:39.428Z",
+          "hash": "433ee843f0540e1ae63d6d1bce586a4b705451fa9e7846f083907a69296ea068",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:18:54.133Z",
+          "hash": "433ee843f0540e1ae63d6d1bce586a4b705451fa9e7846f083907a69296ea068"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:18:56.030Z",
+          "hash": "433ee843f0540e1ae63d6d1bce586a4b705451fa9e7846f083907a69296ea068"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:19:04.825Z",
+          "hash": "433ee843f0540e1ae63d6d1bce586a4b705451fa9e7846f083907a69296ea068",
+          "arquivos": [
+            "final/story.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:26:54.832Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:29:58.032Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:21.269Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:22.038Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:00:01.866Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:18:51.807Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:18:54.136Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:18:56.032Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:19:04.825Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s05-nao-se-improvisa",
+      "formato": "story",
+      "familia": "institucional",
+      "caminho": "pecas/stories/s05-nao-se-improvisa",
+      "fase": "confianca",
+      "data": "2026-11-20",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "link-curso"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:41.906Z",
+          "hash": "7ab6da76b1c8229cf26a099aef694855b23c87650102bc1df0cce88dc1451ef8",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:19:09.862Z",
+          "hash": "7ab6da76b1c8229cf26a099aef694855b23c87650102bc1df0cce88dc1451ef8"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:19:10.699Z",
+          "hash": "7ab6da76b1c8229cf26a099aef694855b23c87650102bc1df0cce88dc1451ef8"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:19:14.112Z",
+          "hash": "7ab6da76b1c8229cf26a099aef694855b23c87650102bc1df0cce88dc1451ef8",
+          "arquivos": [
+            "final/story.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:26:57.345Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:30:11.412Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:22.691Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:23.321Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:00:03.349Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:19:08.943Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:19:09.863Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:19:10.701Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:19:14.112Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s06-homologacao",
+      "formato": "story",
+      "familia": "institucional",
+      "caminho": "pecas/stories/s06-homologacao",
+      "fase": "confianca",
+      "data": "2026-11-23",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "homologacao",
+          "duracao",
+          "requisito-acesso",
+          "link-curso"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:43.399Z",
+          "hash": "ee098042b972e647224e9535241baa55e8688baf96b6de5cb6a9ae051a9f9e25",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:19:16.349Z",
+          "hash": "ee098042b972e647224e9535241baa55e8688baf96b6de5cb6a9ae051a9f9e25"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:19:17.114Z",
+          "hash": "ee098042b972e647224e9535241baa55e8688baf96b6de5cb6a9ae051a9f9e25"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:19:20.376Z",
+          "hash": "ee098042b972e647224e9535241baa55e8688baf96b6de5cb6a9ae051a9f9e25",
+          "arquivos": [
+            "final/story.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:26:58.475Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:30:18.833Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:24.071Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:24.727Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:00:04.672Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:19:15.409Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:19:16.350Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:19:17.116Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:19:20.376Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s07-como-funciona",
+      "formato": "story",
+      "familia": "informativo",
+      "caminho": "pecas/stories/s07-como-funciona",
+      "fase": "confianca",
+      "data": "2026-11-24",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "duracao",
+          "regime",
+          "requisito-acesso"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:45.519Z",
+          "hash": "a9a5b1095c63bcda579d44bf55e419497e90590d3dc2dcaecbd8eba9593b2ecf",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:19:22.788Z",
+          "hash": "a9a5b1095c63bcda579d44bf55e419497e90590d3dc2dcaecbd8eba9593b2ecf"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:19:23.845Z",
+          "hash": "a9a5b1095c63bcda579d44bf55e419497e90590d3dc2dcaecbd8eba9593b2ecf"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:19:28.865Z",
+          "hash": "a9a5b1095c63bcda579d44bf55e419497e90590d3dc2dcaecbd8eba9593b2ecf",
+          "arquivos": [
+            "final/story-01.png",
+            "final/story-02.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:26:59.450Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:30:25.766Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:25.423Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:26.078Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:00:06.774Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:19:21.960Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:19:22.788Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:19:23.846Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:19:28.865Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s08-para-si",
+      "formato": "story",
+      "familia": "informativo",
+      "caminho": "pecas/stories/s08-para-si",
+      "fase": "confianca",
+      "data": "2026-11-25",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "requisito-acesso"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:47.601Z",
+          "hash": "d3c40258c1a2cff546a0c9f7ff7733efce58438e03029ba1b114b5d7fa65414a",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:19:34.633Z",
+          "hash": "d3c40258c1a2cff546a0c9f7ff7733efce58438e03029ba1b114b5d7fa65414a"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:19:37.729Z",
+          "hash": "d3c40258c1a2cff546a0c9f7ff7733efce58438e03029ba1b114b5d7fa65414a"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:19:47.930Z",
+          "hash": "d3c40258c1a2cff546a0c9f7ff7733efce58438e03029ba1b114b5d7fa65414a",
+          "arquivos": [
+            "final/story-01.png",
+            "final/story-02.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:27:00.436Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:30:33.626Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:26.932Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:28.267Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:00:08.955Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:19:31.293Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:19:34.633Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:19:37.730Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:19:47.930Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s09-e-amanha",
+      "formato": "story",
+      "familia": "teaser",
+      "caminho": "pecas/stories/s09-e-amanha",
+      "fase": "lancamento",
+      "data": "2026-11-26",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "inicio-oferta"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:49.802Z",
+          "hash": "3bdd3516b9e99f65e81b6d42b3929a93f60ddc08805a2b55d4386cb264bad292",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:19:52.989Z",
+          "hash": "3bdd3516b9e99f65e81b6d42b3929a93f60ddc08805a2b55d4386cb264bad292"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:19:53.669Z",
+          "hash": "3bdd3516b9e99f65e81b6d42b3929a93f60ddc08805a2b55d4386cb264bad292"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:19:58.335Z",
+          "hash": "3bdd3516b9e99f65e81b6d42b3929a93f60ddc08805a2b55d4386cb264bad292",
+          "arquivos": [
+            "final/story-01.png",
+            "final/story-02.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:27:01.490Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:30:45.576Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T17:59:29.193Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T17:59:30.072Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:00:11.214Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:19:52.219Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:19:52.990Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:19:53.670Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:19:58.335Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s10-lancamento",
+      "formato": "story",
+      "familia": "promocional",
+      "caminho": "pecas/stories/s10-lancamento",
+      "fase": "lancamento",
+      "data": "2026-11-27",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "preco-habitual",
+          "preco-black-friday",
+          "condicao-pagamento",
+          "requisito-acesso",
+          "homologacao",
+          "duracao",
+          "fim-oferta",
+          "iva-precos",
+          "validacao-precos",
+          "landing-page"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:53.371Z",
+          "hash": "cdccb1d3f2a518dea7742e177e5e247e019b6c3483373cf418f633c71727ee16",
+          "erros": 0,
+          "avisos": 2
+        },
+        "submetida": {
+          "em": "2026-11-18T18:20:00.629Z",
+          "hash": "cdccb1d3f2a518dea7742e177e5e247e019b6c3483373cf418f633c71727ee16"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:20:01.533Z",
+          "hash": "cdccb1d3f2a518dea7742e177e5e247e019b6c3483373cf418f633c71727ee16"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:20:06.059Z",
+          "hash": "cdccb1d3f2a518dea7742e177e5e247e019b6c3483373cf418f633c71727ee16",
+          "arquivos": [
+            "final/story-01.png",
+            "final/story-02.png",
+            "final/story-03.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:27:02.529Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:31:00.961Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T18:14:32.724Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:14:33.624Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:15:01.881Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:19:59.672Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:20:00.629Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:20:01.534Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:20:06.059Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s11-esclarecimento",
+      "formato": "story",
+      "familia": "promocional",
+      "caminho": "pecas/stories/s11-esclarecimento",
+      "fase": "conversao",
+      "data": "2026-11-28",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "preco-black-friday",
+          "condicao-pagamento",
+          "requisito-acesso",
+          "iva-precos",
+          "validacao-precos",
+          "landing-page"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:56.790Z",
+          "hash": "5ff84f40613f92307be778dbbfd90fc9a4afc6980488ab1725e3ac42b7c2c801",
+          "erros": 0,
+          "avisos": 1
+        },
+        "submetida": {
+          "em": "2026-11-18T18:20:07.916Z",
+          "hash": "5ff84f40613f92307be778dbbfd90fc9a4afc6980488ab1725e3ac42b7c2c801"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:20:08.582Z",
+          "hash": "5ff84f40613f92307be778dbbfd90fc9a4afc6980488ab1725e3ac42b7c2c801"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:20:12.194Z",
+          "hash": "5ff84f40613f92307be778dbbfd90fc9a4afc6980488ab1725e3ac42b7c2c801",
+          "arquivos": [
+            "final/story-01.png",
+            "final/story-02.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:27:03.389Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:31:13.373Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T18:14:34.384Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:14:35.050Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:15:05.924Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:20:07.188Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:20:07.916Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:20:08.583Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:20:12.194Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s12-reforco",
+      "formato": "story",
+      "familia": "promocional",
+      "caminho": "pecas/stories/s12-reforco",
+      "fase": "conversao",
+      "data": "2026-11-29",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "preco-black-friday",
+          "condicao-pagamento",
+          "requisito-acesso",
+          "fim-oferta",
+          "iva-precos",
+          "validacao-precos",
+          "landing-page"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:16:58.465Z",
+          "hash": "0517a96ac3c33bcf35231155e96423c7f4f3b7ad15c6bb31a8ee56a8006e8d4c",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-18T18:20:14.018Z",
+          "hash": "0517a96ac3c33bcf35231155e96423c7f4f3b7ad15c6bb31a8ee56a8006e8d4c"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:20:14.658Z",
+          "hash": "0517a96ac3c33bcf35231155e96423c7f4f3b7ad15c6bb31a8ee56a8006e8d4c"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:20:17.781Z",
+          "hash": "0517a96ac3c33bcf35231155e96423c7f4f3b7ad15c6bb31a8ee56a8006e8d4c",
+          "arquivos": [
+            "final/story.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:27:04.472Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:31:24.257Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T18:14:35.722Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:14:36.379Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:15:09.342Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:20:13.309Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:20:14.018Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:20:14.659Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:20:17.781Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s13-ultimo-dia",
+      "formato": "story",
+      "familia": "promocional",
+      "caminho": "pecas/stories/s13-ultimo-dia",
+      "fase": "conversao",
+      "data": "2026-11-30",
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "preco-black-friday",
+          "condicao-pagamento",
+          "requisito-acesso",
+          "fim-oferta",
+          "iva-precos",
+          "validacao-precos",
+          "landing-page"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-18T18:17:00.747Z",
+          "hash": "e849f118d9e1ef2eb43fac84798ac7461defb2492734bc40a4ad992d951f66c5",
+          "erros": 0,
+          "avisos": 2
+        },
+        "submetida": {
+          "em": "2026-11-18T18:20:19.570Z",
+          "hash": "e849f118d9e1ef2eb43fac84798ac7461defb2492734bc40a4ad992d951f66c5"
+        },
+        "aprovada": {
+          "em": "2026-11-18T18:20:20.260Z",
+          "hash": "e849f118d9e1ef2eb43fac84798ac7461defb2492734bc40a4ad992d951f66c5"
+        },
+        "exportada": {
+          "em": "2026-11-18T18:20:23.892Z",
+          "hash": "e849f118d9e1ef2eb43fac84798ac7461defb2492734bc40a4ad992d951f66c5",
+          "arquivos": [
+            "final/story-01.png",
+            "final/story-02.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-04T09:27:05.568Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-04T09:31:34.382Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-18T18:14:37.032Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:14:37.670Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:15:13.393Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-18T18:20:18.879Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "campanha.css corrigido (simulação do autocolante de link vazava na exportação)"
+        },
+        {
+          "em": "2026-11-18T18:20:19.570Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-18T18:20:20.261Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada"
+        },
+        {
+          "em": "2026-11-18T18:20:23.892Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    }
+  ]
+}

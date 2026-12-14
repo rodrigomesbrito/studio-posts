@@ -1,0 +1,35 @@
+/* 03 — Não se improvisa (v3, 2026-11-18). Afirmação forte em duas batidas: o título em branco e a resposta
+   "Aprende-se." acesa, presa à linha de luz que entra pela esquerda. */
+
+.p03__foto { object-position: 62% 12%; --fusao-inicio: 26%; --fusao-fim: 58%; }
+.p03__sombra { --sombra-a: 0.5; }
+.p03__luz { --luz-quente: 0% 70%; --luz-quente-a: 0.16; --luz-fria: 100% 0%; --luz-fria-a: 0.18; }
+
+.p03__titulo { --t: 100px; max-width: 9.6em; }
+
+.p03__resposta {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 26px 0 0 calc(var(--margem) * -1);
+  font-family: var(--fonte-titulo);
+  font-size: 100px;
+  font-weight: 780;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cor-amarelo);
+  text-shadow: 0 0 0.25em rgb(var(--luz-quente-rgb) / 0.35);
+}
+.p03__linha { width: 150px; }
+
+.p03__apoio { margin-top: 34px; }
+.p03__cta { font-size: 28px; }
+
+/* Foto de banco (2026-11-18): janela no topo; capacete e rosto acima do título. */
+.p03 { --janela-h: 760px; }
+.p03__foto { object-position: 50% 0%; --fusao-inicio: 50%; --fusao-fim: 98%; }
+
+/* 2026-11-18: troca de foto a pedido do usuário — técnico de costas a entrar na fábrica (luz fria, faixa refletora acesa). */
+.p03 { --janela-h: 800px; }
+.p03__foto { object-position: 50% 12%; filter: saturate(0.85) brightness(1) contrast(1.06); }

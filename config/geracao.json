@@ -1,0 +1,65 @@
+{
+  "_nota": "Configuração da geração de imagens (OpenAI). Modelos, preços e limites são editáveis. Verifique a documentação oficial antes de trocar de modelo.",
+  "perfilPadrao": "exploracao",
+  "perfis": {
+    "exploracao": {
+      "descricao": "Exploração visual barata e rápida: testar caminhos, composições e luz.",
+      "modelo": "gpt-image-2.5-flare",
+      "qualidade": "low",
+      "tamanho": "1024x1536",
+      "formatoSaida": "png"
+    },
+    "refinamento": {
+      "descricao": "Caminho já escolhido; avaliar detalhe antes da versão final.",
+      "modelo": "gpt-image-2.5-flare",
+      "qualidade": "medium",
+      "tamanho": "1024x1536",
+      "formatoSaida": "png"
+    },
+    "producao": {
+      "descricao": "Imagem final para peças aprovadas.",
+      "modelo": "gpt-image-2.5-sunburst",
+      "qualidade": "high",
+      "tamanho": "1024x1536",
+      "formatoSaida": "png"
+    }
+  },
+  "limites": {
+    "imagensPorExecucao": 4,
+    "imagensPorExecucaoMaximo": 10,
+    "orcamentoGlobalUSD": 100,
+    "orcamentoPadraoCampanhaUSD": 20,
+    "alertaPercentual": 80
+  },
+  "estimativa": {
+    "_nota": "Reservas conservadoras usadas apenas para bloquear gastos antes de existir histórico local. NÃO são preços oficiais: a OpenAI não publica custo por imagem para os modelos 2.5. Depois das primeiras gerações reais, a estimativa passa a usar a média do histórico.",
+    "reservaPorImagemUSD": {
+      "low": 0.05,
+      "medium": 0.15,
+      "high": 0.4,
+      "xhigh": 0.8,
+      "max": 1.2,
+      "auto": 0.4
+    },
+    "reservaPorReferenciaUSD": 0.03
+  },
+  "precos": {
+    "fonte": "https://developers.openai.com/api/docs/pricing",
+    "consultadoEm": "2026-11-03",
+    "unidade": "USD por 1 milhão de tokens, processamento Standard (Images API, sem desconto de cache)",
+    "modelos": {
+      "gpt-image-2.5-sunburst": { "textoEntrada": 5, "imagemEntrada": 8, "imagemSaida": 30 },
+      "gpt-image-2.5-flare": { "textoEntrada": 5, "imagemEntrada": 8, "imagemSaida": 30 },
+      "gpt-image-2": { "textoEntrada": 5, "imagemEntrada": 8, "imagemSaida": 30 }
+    }
+  },
+  "referencias": {
+    "_nota": "Referências e imagens-base são reduzidas localmente antes do envio (menos tokens de entrada). Os originais nunca são alterados.",
+    "ladoMaximoPx": 1536
+  },
+  "api": {
+    "timeoutSegundos": 240,
+    "tentativas": 3,
+    "esperaEntreTentativasSegundos": 4
+  }
+}

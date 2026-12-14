@@ -1,0 +1,23 @@
+/* Tokens da marca Conclusão — Estudos e Formação.
+   Sobrescrevem os padrões de templates/base/base.css e valem para todas as peças da marca.
+   Estado: PROVISÓRIO — identidade oficial pendente (ver identidade.md).
+   Enquanto as linhas abaixo estiverem comentadas, as peças usam os padrões neutros da base. */
+
+/* Fontes da marca: coloque os arquivos licenciados em assets/fontes/ e declare aqui.
+@font-face {
+  font-family: "Fonte da Marca";
+  src: url("assets/fontes/arquivo.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: block;
+}
+*/
+
+:root {
+  /* --cor-fundo: ;      fundo predominante */
+  /* --cor-tinta: ;      texto principal */
+  /* --cor-destaque: ;   acento / chamada */
+  /* --cor-apoio: ;      cor secundária */
+  /* --cor-suave: ;      superfícies e divisores */
+  /* --fonte-titulo: ; */
+  /* --fonte-texto: ; */
+}

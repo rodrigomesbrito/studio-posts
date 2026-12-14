@@ -1,0 +1,39 @@
+{
+  "name": "studio-posts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Estúdio local de produção de posts para redes sociais operado pelo Claude Code.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "marca:criar": "tsx scripts/criar-marca.ts",
+    "campanha:criar": "tsx scripts/criar-campanha.ts",
+    "peca:criar": "tsx scripts/criar-peca.ts",
+    "estado": "tsx scripts/estado.ts",
+    "imagem:gerar": "tsx scripts/gerar-imagem.ts",
+    "imagem:aprovar": "tsx scripts/aprovar-imagem.ts",
+    "previa": "tsx scripts/previa.ts",
+    "exportar": "tsx scripts/exportar.ts",
+    "validar": "tsx scripts/validar.ts",
+    "painel": "tsx scripts/gerar-painel.ts",
+    "vitrine": "tsx scripts/vitrine.ts",
+    "consumo": "tsx scripts/consumo.ts",
+    "servidor": "tsx scripts/servidor.ts",
+    "typecheck": "tsc -p .",
+    "test": "STUDIO_BLOQUEAR_API=1 OPENAI_API_KEY= tsx --test tests/*.test.ts",
+    "verify": "npm run typecheck && npm run validar && npm test"
+  },
+  "dependencies": {
+    "openai": "7.38.0",
+    "playwright": "1.61.1",
+    "sharp": "0.35.5",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}

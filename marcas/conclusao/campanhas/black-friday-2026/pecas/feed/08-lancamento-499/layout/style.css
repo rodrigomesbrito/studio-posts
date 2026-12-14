@@ -1,0 +1,34 @@
+/* 08 — Lançamento 499 €. Peça mais comercial: composição centrada, o preço acende no cartão de vidro
+   pousado sobre a linha de luz; a condição de pagamento fecha o cartão, colada ao preço. */
+
+.p08__luz { --luz-quente: 50% 50%; --luz-quente-a: 0.26; --luz-fria: 50% 0%; --luz-fria-a: 0.2; }
+
+.p08__area {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto;
+  justify-items: center;
+  row-gap: 34px;
+  text-align: center;
+}
+
+.p08__topo { display: grid; justify-items: center; gap: 26px; }
+.p08__assinatura { justify-items: center; }
+.p08__assinatura .bf-assinatura__evento { font-size: 44px; }
+.p08__assinatura .bf-assinatura__marca { font-size: 64px; }
+.p08__curso { font-size: 36px; line-height: 1.12; letter-spacing: 0.03em; }
+
+.p08__horizonte { align-self: center; --horizonte: 58%; }
+
+.p08__rodape { display: grid; justify-items: center; row-gap: 22px; }
+.p08__requisito { justify-self: center; font-size: 32px; text-transform: none; letter-spacing: 0.01em; }
+.p08__cta { justify-self: center; font-size: 30px; }
+.p08__periodo { font-size: 32px; font-weight: 800; letter-spacing: 0.06em; color: var(--cor-amarelo); }
+.p08__logo { margin-top: 8px; --logo: 200px; }
+
+/* Fundo: a linha de luz fotografada atravessa a imagem à altura da linha do cartão do preço.
+   Velatura preta forte em cima (assinatura e curso) e em baixo (requisito, prazo e botão). */
+.p08__foto { object-position: 50% 50%; }
+.p08__velatura {
+  background: linear-gradient(to bottom, rgb(7 9 13 / 0.9) 0%, rgb(7 9 13 / 0.55) 35%, rgb(7 9 13 / 0.45) 55%, rgb(7 9 13 / 0.92) 78%, rgb(7 9 13 / 0.96) 100%);
+}

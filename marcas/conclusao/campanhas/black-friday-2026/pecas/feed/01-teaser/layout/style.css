@@ -1,0 +1,17 @@
+/* 01 — Teaser (v3, 2026-11-18). A foto dissolve-se no azul-noite; a assinatura "Black Friday Conclusão" é a
+   leitura principal; a data ganha um cartão próprio ("guarde a data") ao lado da frase. */
+
+.p01__foto { object-position: 72% 18%; --fusao-inicio: 22%; --fusao-fim: 56%; }
+.p01__sombra { --sombra-a: 0.55; }
+.p01__luz { --luz-quente: 0% 78%; --luz-quente-a: 0.18; --luz-fria: 95% 0%; --luz-fria-a: 0.2; }
+
+.p01__assinatura .bf-assinatura__evento { font-size: 90px; }
+.p01__assinatura .bf-assinatura__marca { font-size: 134px; }
+
+/* A linha de luz entra pela borda esquerda e para antes do fim: o próximo passo. */
+.p01__linha { width: 640px; margin: 34px 0 40px calc(var(--margem) * -1); }
+
+.p01__fecho { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 48px; width: 100%; }
+.p01__frase { font-size: 46px; font-weight: 400; line-height: 1.18; color: rgb(255 255 255 / 0.9); text-wrap: balance; }
+.p01__frase strong { font-weight: 760; color: var(--cor-amarelo); }
+.p01__data { padding: 24px 40px 28px; }

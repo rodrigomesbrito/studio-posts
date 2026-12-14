@@ -1,0 +1,17 @@
+/* s10-lancamento — Lançamento (27/11): acompanha o post 08; preço no cartão do 08.
+   Padrão v3 dos Stories (2026-11-18): sistema comum em campanha.css (.bf-st…); aqui só o que é desta peça. */
+
+.s10--1 .s10__foto { transform: translateY(182px) scale(1.04); }
+.s10--2 { --janela-h: 1060px; }
+.s10--2 .s10__foto { object-position: 50% 20%; }
+.s10--3 .s10__foto { transform: translateY(31px) scale(1.04); }
+
+.s10__luz { --luz-quente: 50% 56%; --luz-quente-a: 0.24; --luz-fria: 50% 0%; --luz-fria-a: 0.12; }
+.s10__chegou { --t: 96px; }
+.s10__especial { --t: 92px; }
+.s10__anel { --anel: 130px; margin-bottom: 40px; }
+.s10__homologada { --t: 100px; }
+.s10__assinatura .bf-assinatura__evento { font-size: 70px; }
+.s10__assinatura .bf-assinatura__marca { font-size: 104px; }
+.s10__ate { margin-top: 44px; font-size: 34px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--cor-amarelo); }
+.s10__invista { --t: 84px; }

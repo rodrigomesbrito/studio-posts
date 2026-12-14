@@ -1,0 +1,30 @@
+/* 06 — O curso TSST é para si? (v3, 2026-11-18). Estrutura de carrossel comum (.bf-car em campanha.css),
+   foto em todos os slides; secções "Requisitos", "Competências", "Formato". */
+
+.c06__capa { --t: 112px; }
+.c06--1 .c06__foto { object-position: 70% 20%; --fusao-inicio: 36%; --fusao-fim: 72%; }
+
+.c06--2 { --janela-h: 760px; } .c06--2 .c06__foto { object-position: 50% 40%; filter: saturate(0.9) brightness(0.92) contrast(1.05); }
+.c06--3 { --janela-h: 640px; } .c06--3 .c06__foto { object-position: 50% 30%; }
+.c06--4 { --janela-h: 640px; } .c06--4 .c06__foto { object-position: 40% 8%; }
+.c06--5 { --janela-h: 760px; } .c06--5 .c06__foto { object-position: 50% 57%; filter: saturate(0.85) brightness(0.78) contrast(1.08); }
+
+.c06__luz { --luz-fria-a: 0.16; --luz-quente-a: 0.14; }
+.c06--2 .c06__luz, .c06--4 .c06__luz { --luz-quente: 100% 80%; }
+.c06--3 .c06__luz, .c06--5 .c06__luz { --luz-quente: 0% 80%; }
+
+.c06__nota { margin-top: 22px; font-size: 30px; font-weight: 400; color: var(--cor-apoio); }
+.c06__t3 { --t: 76px; }
+.c06__chips { margin-top: 26px; }
+
+/* Duas horas lado a lado: 420 h (branco) e 120 h (aceso). */
+.c06__horas { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; margin-top: 36px; }
+.c06__bloco { display: grid; align-content: start; gap: 12px; padding: 30px 30px 32px; border: 2px solid rgb(255 255 255 / 0.18); border-radius: 28px; background: rgb(10 22 40 / 0.6); backdrop-filter: blur(14px); }
+.c06__bloco--aceso { border-color: rgb(var(--luz-quente-rgb) / 0.7); box-shadow: 0 0 40px rgb(var(--luz-quente-rgb) / 0.18); }
+.c06__num { font-family: var(--fonte-titulo); font-size: 104px; font-weight: 300; font-stretch: 110%; line-height: 0.9; letter-spacing: -0.02em; }
+.c06__bloco--aceso .c06__num { color: var(--cor-amarelo); text-shadow: var(--brilho); }
+.c06__rot { font-size: 30px; font-weight: 500; line-height: 1.2; color: rgb(255 255 255 / 0.86); }
+
+.c06__fecho { --t: 78px; }
+.c06__acoes { display: grid; justify-items: start; gap: 22px; width: 100%; margin-top: 34px; }
+.c06__acoes .bf-cta { font-size: 28px; }

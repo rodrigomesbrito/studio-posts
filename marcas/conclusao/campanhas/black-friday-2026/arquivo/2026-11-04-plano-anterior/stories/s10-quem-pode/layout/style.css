@@ -1,0 +1,11 @@
+/* s10 — Quem pode (28/11). Requisitos e preço, mesma linguagem do lançamento.
+   Grade e papéis de texto comuns em campanha.css (.bf-story…); aqui só o que é desta peça. */
+
+.s10--quem .s10__luz { --luz-quente: 0% 60%; --luz-quente-a: 0.22; --luz-fria: 100% 0%; --luz-fria-a: 0.16; }
+.s10--beneficiar .s10__luz { --luz-quente: 50% 50%; --luz-quente-a: 0.26; --luz-fria: 50% 0%; --luz-fria-a: 0.18; }
+.s10__pergunta { font-size: 112px; }
+.s10__linha { width: 640px; margin-left: -64px; }
+.s10__resposta { display: flex; align-items: center; gap: 24px; font-size: 58px; font-weight: 760; }
+.s10__como { font-size: 92px; }
+.s10--beneficiar .s10__oferta { --preco: 300px; }
+.s10__autocolante--link { --autocolante: 180px; width: 100%; }

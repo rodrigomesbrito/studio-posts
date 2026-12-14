@@ -1,0 +1,646 @@
+/* Linguagem visual da campanha Black Friday 2026 — "Linha de luz" (v2, depois das referências do usuário).
+   Direção aprovada em 2026-11-03 (ver campanha.md › Direção de arte). Paleta provisória do briefing §7
+   (preto, azul-escuro, amarelo, branco) até chegar a identidade oficial; o azul do logótipo entra só como luz fria.
+   Herda marca.css. Tudo o que se repete entre peças vive aqui; o layout de cada peça só compõe. */
+
+:root {
+  --cor-noite: #0a1628;
+  --cor-preto: #07090d;
+  --cor-amarelo: #ffc21a;
+  --cor-branco: #ffffff;
+  --cor-nevoa: #a9b6c8;
+  --luz-quente-rgb: 255 194 26;
+  --luz-fria-rgb: 45 157 225;
+
+  --cor-fundo: var(--cor-noite);
+  --cor-tinta: var(--cor-branco);
+  --cor-destaque: var(--cor-amarelo);
+  --cor-sobre-destaque: var(--cor-preto);
+  --cor-apoio: var(--cor-nevoa);
+  --cor-suave: rgb(255 255 255 / 0.16);
+
+  --vidro: rgb(255 255 255 / 0.07);
+  --vidro-borda: rgb(255 255 255 / 0.2);
+  --brilho: 0 0 0.3em rgb(var(--luz-quente-rgb) / 0.5);
+
+  --margem: 80px;
+  --linha: 5px;
+  --logo: 230px;
+}
+
+/* Temas por fase: noite (interesse e confiança), preto (lançamento e conversão). */
+.tema-noite { --cor-fundo: var(--cor-noite); }
+.tema-preto { --cor-fundo: var(--cor-preto); }
+
+/* Luz ambiente: duas fontes de luz desenhadas (fria em cima, quente junto da linha), não gradiente decorativo.
+   Cada peça escolhe onde ficam: --luz-fria / --luz-quente (posição) e --luz-fria-a / --luz-quente-a (intensidade). */
+.bf-luz {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 62% 42% at var(--luz-quente, 20% 100%), rgb(var(--luz-quente-rgb) / var(--luz-quente-a, 0.16)), transparent),
+    radial-gradient(ellipse 75% 55% at var(--luz-fria, 90% 0%), rgb(var(--luz-fria-rgb) / var(--luz-fria-a, 0.26)), transparent);
+}
+
+/* Logótipo oficial (versões com fundo transparente derivadas do PNG da marca). */
+.bf-logo { width: var(--logo); height: auto; }
+
+/* Assinatura "BLACK FRIDAY / CONCLUSÃO": fina e larga com brilho em cima, cheia em baixo. */
+.bf-assinatura { display: grid; justify-items: start; font-family: var(--fonte-titulo); text-transform: uppercase; line-height: 0.92; }
+.bf-assinatura__evento {
+  font-weight: 250;
+  font-stretch: 125%;
+  letter-spacing: 0.06em;
+  color: var(--cor-amarelo);
+  text-shadow: var(--brilho);
+}
+.bf-assinatura__marca { font-weight: 800; letter-spacing: 0.005em; }
+
+/* Título: Archivo cheia na largura normal, caixa-alta como no briefing. */
+.bf-titulo {
+  font-family: var(--fonte-titulo);
+  font-weight: 760;
+  line-height: 0.98;
+  letter-spacing: -0.012em;
+  text-transform: uppercase;
+}
+
+/* Voz de luz: fina, larga e com brilho, para respostas curtas e números ("SIM.", "540"). */
+.bf-luminoso {
+  font-family: var(--fonte-titulo);
+  font-weight: 220;
+  font-stretch: 125%;
+  line-height: 0.85;
+  letter-spacing: 0.01em;
+  color: var(--cor-amarelo);
+  text-shadow: var(--brilho);
+}
+
+/* Linha de luz: a linha amarela de segurança, agora acesa. Mais grossa no lançamento e na conversão. */
+.bf-linha {
+  height: var(--linha);
+  border-radius: 99px;
+  background: var(--cor-amarelo);
+  box-shadow: 0 0 10px rgb(var(--luz-quente-rgb) / 0.85), 0 0 44px rgb(var(--luz-quente-rgb) / 0.45);
+}
+.bf-linha--forte { --linha: 9px; }
+
+/* Vidro: cartões e pílulas translúcidos sobre a luz ou a foto. */
+.bf-vidro {
+  border: 2px solid var(--vidro-borda);
+  border-radius: 32px;
+  background: var(--vidro);
+  backdrop-filter: blur(18px);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.1);
+}
+.bf-pilula {
+  justify-self: start;
+  align-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  padding: 0.5em 1em 0.54em;
+  border: 2px solid var(--vidro-borda);
+  border-radius: 999px;
+  background: var(--vidro);
+  backdrop-filter: blur(18px);
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.bf-pilula--acesa {
+  border-color: rgb(var(--luz-quente-rgb) / 0.8);
+  color: var(--cor-amarelo);
+  box-shadow: 0 0 30px rgb(var(--luz-quente-rgb) / 0.28), inset 0 0 18px rgb(var(--luz-quente-rgb) / 0.12);
+}
+
+/* Visto: círculo amarelo com o sinal desenhado em CSS. */
+.bf-check {
+  --lado: 1.05em;
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: var(--lado);
+  height: var(--lado);
+  border-radius: 50%;
+  background: var(--cor-amarelo);
+  box-shadow: 0 0 0.45em rgb(var(--luz-quente-rgb) / 0.45);
+  vertical-align: -0.16em;
+}
+.bf-check::after {
+  content: "";
+  position: absolute;
+  left: 37%;
+  top: 19%;
+  width: 26%;
+  height: 46%;
+  border: solid var(--cor-preto);
+  border-width: 0 0.11em 0.11em 0;
+  transform: rotate(40deg);
+}
+
+/* Palavra-chave em amarelo dentro de uma frase. */
+.bf-realce { color: var(--cor-amarelo); font-weight: 760; }
+
+/* Chamada para a ação: pílula amarela com seta desenhada (não é texto). */
+.bf-cta {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75em;
+  padding: 0.72em 1.05em 0.76em 1.25em;
+  border-radius: 999px;
+  background: var(--cor-amarelo);
+  color: var(--cor-preto);
+  box-shadow: 0 0 40px rgb(var(--luz-quente-rgb) / 0.35);
+  font-size: var(--t-legenda);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  line-height: 1;
+  white-space: nowrap;
+}
+.bf-cta::after {
+  content: "";
+  width: 0.5em;
+  height: 0.5em;
+  border: solid currentColor;
+  border-width: 0.14em 0.14em 0 0;
+  transform: rotate(45deg);
+  margin-right: 0.2em;
+}
+
+/* CTA discreto (fases de interesse e confiança): só contorno aceso, sem fundo. */
+.bf-cta--contorno {
+  background: transparent;
+  color: var(--cor-amarelo);
+  box-shadow: inset 0 0 0 3px rgb(var(--luz-quente-rgb) / 0.85), 0 0 28px rgb(var(--luz-quente-rgb) / 0.22);
+}
+
+/* Progresso do carrossel: traços em vez de "2/7" (indica a sequência sem acrescentar texto). */
+.bf-progresso { display: flex; gap: 8px; }
+.bf-progresso i { width: 22px; height: 6px; border-radius: 99px; background: var(--cor-suave); }
+.bf-progresso i.atual { width: 44px; background: var(--cor-amarelo); box-shadow: 0 0 12px rgb(var(--luz-quente-rgb) / 0.7); }
+
+/* Indicador de deslizar (capa de carrossel): círculo com seta desenhada. */
+.bf-deslizar {
+  position: relative;
+  flex: none;
+  width: 92px;
+  height: 92px;
+  border: 2px solid rgb(var(--luz-quente-rgb) / 0.8);
+  border-radius: 50%;
+  box-shadow: 0 0 26px rgb(var(--luz-quente-rgb) / 0.3);
+}
+.bf-deslizar::before {
+  content: "";
+  position: absolute;
+  left: 26px;
+  top: 44px;
+  width: 38px;
+  height: 3px;
+  background: var(--cor-amarelo);
+}
+.bf-deslizar::after {
+  content: "";
+  position: absolute;
+  left: 46px;
+  top: 35px;
+  width: 18px;
+  height: 18px;
+  border: solid var(--cor-amarelo);
+  border-width: 3px 3px 0 0;
+  transform: rotate(45deg);
+}
+
+/* Fotografia sempre tratada: velatura azul-noite para o texto nunca assentar em foto crua. */
+.bf-velatura { position: absolute; inset: 0; pointer-events: none; }
+
+/* Oferta: o preço aceso num cartão de vidro; a condição de pagamento fecha o cartão, nunca separada do preço.
+   Usar com .bf-vidro. Ajustes por peça: --oferta-largura, --preco. */
+.bf-oferta {
+  display: grid;
+  justify-items: center;
+  width: var(--oferta-largura, 840px);
+  padding-top: 38px;
+  overflow: hidden;
+  text-align: center;
+  background: rgb(10 14 22 / 0.72);
+  border-color: rgb(var(--luz-quente-rgb) / 0.45);
+  box-shadow: 0 0 60px rgb(var(--luz-quente-rgb) / 0.18), inset 0 1px 0 rgb(255 255 255 / 0.12);
+}
+.bf-oferta__habitual { font-size: 36px; font-weight: 400; color: var(--cor-apoio); }
+.bf-oferta__habitual s {
+  font-weight: 700;
+  color: var(--cor-branco);
+  text-decoration-color: var(--cor-amarelo);
+  text-decoration-thickness: 4px;
+}
+.bf-oferta__preco {
+  margin: 6px 0 22px;
+  font-family: var(--fonte-titulo);
+  font-size: var(--preco, 320px);
+  font-weight: 760;
+  line-height: 0.82;
+  letter-spacing: -0.035em;
+  color: var(--cor-amarelo);
+  text-shadow: 0 0 0.18em rgb(var(--luz-quente-rgb) / 0.45);
+  font-variant-numeric: lining-nums;
+}
+.bf-oferta__moeda { font-size: 0.36em; vertical-align: 1.1em; letter-spacing: 0; }
+.bf-oferta__condicao {
+  justify-self: stretch;
+  padding: 22px 24px 24px;
+  background: var(--cor-branco);
+  color: var(--cor-preto);
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+/* Horizonte: a linha de luz forte atravessa a peça de ponta a ponta por trás do bloco que a classe envolve
+   (o cartão do preço "assenta" nela). --horizonte = altura da linha dentro do bloco. */
+.bf-horizonte { position: relative; }
+.bf-horizonte::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: -1100px;
+  right: -1100px;
+  top: var(--horizonte, 50%);
+  height: 9px;
+  margin-top: -4px;
+  border-radius: 99px;
+  background: var(--cor-amarelo);
+  box-shadow: 0 0 10px rgb(var(--luz-quente-rgb) / 0.85), 0 0 44px rgb(var(--luz-quente-rgb) / 0.45);
+}
+
+/* Anel de verificação aceso (homologação, requisitos). Não é selo oficial nem logótipo da ACT. */
+.bf-anel {
+  --anel: 150px;
+  position: relative;
+  flex: none;
+  width: var(--anel);
+  height: var(--anel);
+  border: 3px solid rgb(var(--luz-quente-rgb) / 0.85);
+  border-radius: 50%;
+  box-shadow: 0 0 34px rgb(var(--luz-quente-rgb) / 0.35), inset 0 0 26px rgb(var(--luz-quente-rgb) / 0.16);
+}
+.bf-anel::after {
+  content: "";
+  position: absolute;
+  left: 38%;
+  top: 22%;
+  width: 24%;
+  height: 42%;
+  border: solid var(--cor-amarelo);
+  border-width: 0 calc(var(--anel) * 0.06) calc(var(--anel) * 0.06) 0;
+  transform: rotate(40deg);
+  filter: drop-shadow(0 0 8px rgb(var(--luz-quente-rgb) / 0.6));
+}
+
+/* Numeral gigante desfocado ao fundo (peças de contagem). Decorativo: aria-hidden e data-sangria no HTML. */
+.bf-numeral-fundo {
+  position: absolute;
+  pointer-events: none;
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+  line-height: 0.8;
+  letter-spacing: -0.04em;
+  color: rgb(var(--luz-fria-rgb) / 0.2);
+  filter: blur(5px);
+}
+
+/* Zona reservada a um autocolante do Instagram (sondagem, perguntas, contagem, link, partilha).
+   Fica vazia na arte; o contorno só aparece no navegador, como o guia da área segura. */
+.bf-autocolante { min-height: var(--autocolante, 280px); }
+html:not([data-modo="render"]) .bf-autocolante { outline: 2px dashed rgb(0 190 255 / 0.6); outline-offset: -2px; }
+
+/* Grade dos Stories: logótipo no topo da área segura, corpo, pé (CTA ou autocolante). */
+.bf-story { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto; row-gap: 48px; }
+.bf-story__corpo { align-self: center; display: grid; justify-items: start; gap: 36px; }
+.bf-story__pe { display: grid; justify-items: start; gap: 28px; }
+.bf-story__texto { max-width: 24ch; font-size: 42px; font-weight: 300; line-height: 1.25; }
+.bf-story__nota { font-size: 32px; font-weight: 300; line-height: 1.3; color: var(--cor-apoio); }
+.bf-story__requisito { font-size: 34px; text-transform: none; letter-spacing: 0.01em; }
+.bf-story__cta { font-size: 32px; }
+/* Variante centrada (lançamento e conversão, como o 07). */
+.bf-story--centro { justify-items: center; text-align: center; }
+.bf-story--centro .bf-story__corpo,
+.bf-story--centro .bf-story__pe,
+.bf-story--centro .bf-assinatura { justify-items: center; }
+.bf-story--centro .bf-pilula,
+.bf-story--centro .bf-cta { justify-self: center; }
+
+/* Story: logótipo e linha um pouco maiores. Definido no body para que a peça (e .bf-linha--forte) possam sobrescrever. */
+:where(body[data-formato="story"]) { --logo: 260px; --linha: 6px; }
+
+/* Fundo fotográfico dos Stories: o 1.º ecrã do dia mostra a imagem; os seguintes repetem-na desfocada e escura
+   (continuidade sem ruído). A luz desenhada (.bf-luz) fica por cima da velatura. */
+.bf-fundo-desfocado { filter: blur(28px) brightness(0.6) saturate(0.9); transform: scale(1.12); }
+.bf-velatura--noite { background: linear-gradient(to bottom, rgb(10 22 40 / 0.6) 0%, rgb(10 22 40 / 0.72) 45%, rgb(10 22 40 / 0.94) 100%); }
+.bf-velatura--preto { background: linear-gradient(to bottom, rgb(7 9 13 / 0.62) 0%, rgb(7 9 13 / 0.74) 45%, rgb(7 9 13 / 0.95) 100%); }
+.bf-velatura--total.bf-velatura--noite { background: rgb(10 22 40 / 0.55); }
+.bf-velatura--total.bf-velatura--preto { background: rgb(7 9 13 / 0.55); }
+
+/* ───────────────────────────────────────────────────────────────────────────────────────────────
+   v3 — ajustes de 2026-11-18 (feed): grelha comum, cabeçalho e rodapé fixos, foto com fusão em vez de
+   velatura pesada, etiquetas e números de secção. Mesma paleta e mesma "Linha de luz"; só mais ordem.
+   Todas as peças de feed usam: .bf-grelha (área) → .bf-cabecalho → corpo → .bf-rodape.
+   ─────────────────────────────────────────────────────────────────────────────────────────────── */
+:where(body[data-formato="feed"], body[data-formato="carrossel"]) { --logo: 250px; --margem: 80px; }
+
+/* Grelha da área útil: cabeçalho, corpo (ancorado em baixo) e rodapé. */
+.bf-grelha { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto; row-gap: 40px; }
+.bf-corpo { align-self: end; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; min-width: 0; }
+
+/* Cabeçalho: logótipo à esquerda; etiqueta ou progresso à direita, sempre na mesma linha de base. */
+.bf-cabecalho { display: flex; justify-content: space-between; align-items: center; gap: 32px; }
+.bf-etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--cor-branco);
+  white-space: nowrap;
+  padding: 14px 22px 14px 18px;
+  border: 2px solid rgb(255 255 255 / 0.18);
+  border-radius: 999px;
+  background: rgb(10 22 40 / 0.6);
+  backdrop-filter: blur(14px);
+}
+.bf-etiqueta::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--cor-amarelo);
+  box-shadow: 0 0 12px rgb(var(--luz-quente-rgb) / 0.8);
+}
+
+/* Secção: "RAZÃO 01", "PERGUNTA 02"… pequena, amarela, com traço. Organiza sem competir com o título. */
+.bf-seccao {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 30px;
+  font-size: 26px;
+  font-weight: 750;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cor-amarelo);
+}
+.bf-seccao::before { content: ""; width: 56px; height: 4px; border-radius: 99px; background: currentColor; box-shadow: 0 0 10px rgb(var(--luz-quente-rgb) / 0.7); }
+
+/* Título v3: um pouco mais apertado e com corte equilibrado; o tamanho vem da peça (--t). */
+.bf-h { font-family: var(--fonte-titulo); font-size: var(--t, 92px); font-weight: 780; line-height: 0.96; letter-spacing: -0.02em; text-transform: uppercase; text-wrap: balance; }
+.bf-h em { font-style: normal; color: var(--cor-amarelo); }
+
+/* Texto de apoio v3: maior e mais claro que antes (leitura no telemóvel). */
+.bf-apoio { max-width: 22em; margin-top: 28px; font-size: 38px; font-weight: 400; line-height: 1.28; color: rgb(255 255 255 / 0.86); text-wrap: pretty; }
+.bf-apoio strong { font-weight: 700; color: var(--cor-branco); }
+
+/* Rodapé: filete fino, curso à esquerda e ação ou nota à direita. */
+.bf-rodape { display: flex; justify-content: space-between; align-items: center; gap: 32px; padding-top: 30px; border-top: 2px solid rgb(255 255 255 / 0.16); }
+.bf-rodape__curso { font-size: 25px; font-weight: 600; line-height: 1.25; color: rgb(255 255 255 / 0.9); }
+.bf-rodape__nota { font-size: 24px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--cor-apoio); white-space: nowrap; }
+
+/* Foto com fusão: a imagem dissolve-se no fundo (máscara), em vez de ficar tapada por uma velatura chapada.
+   --fusao-inicio/--fusao-fim = onde começa e acaba a dissolução (de cima para baixo). */
+.bf-foto-fusao {
+  -webkit-mask-image: linear-gradient(to bottom, #000 var(--fusao-inicio, 45%), transparent var(--fusao-fim, 88%));
+          mask-image: linear-gradient(to bottom, #000 var(--fusao-inicio, 45%), transparent var(--fusao-fim, 88%));
+}
+/* Sombra lateral suave para o texto que fica sobre a parte ainda visível da foto. */
+.bf-sombra-texto { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to right, rgb(10 22 40 / var(--sombra-a, 0.75)) 0%, rgb(10 22 40 / 0) 62%); }
+
+/* Cartão de data ("guarde a data"): número aceso sobre o mês. */
+.bf-data { display: grid; justify-items: center; padding: 26px 36px 30px; border-color: rgb(var(--luz-quente-rgb) / 0.7); box-shadow: 0 0 46px rgb(var(--luz-quente-rgb) / 0.22), inset 0 0 26px rgb(var(--luz-quente-rgb) / 0.08); }
+.bf-data__dia { font-family: var(--fonte-titulo); font-size: 150px; font-weight: 300; font-stretch: 110%; line-height: 0.82; color: var(--cor-amarelo); text-shadow: var(--brilho); }
+.bf-data__mes { margin-top: 14px; font-size: 27px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; }
+
+/* Linha de luz contínua do carrossel: atravessa todos os slides à mesma altura (a sequência "liga-se" ao deslizar). */
+.bf-linha-continua { position: absolute; left: 0; right: 0; top: var(--linha-y, 1186px); height: 4px; background: var(--cor-amarelo); box-shadow: 0 0 10px rgb(var(--luz-quente-rgb) / 0.8), 0 0 36px rgb(var(--luz-quente-rgb) / 0.4); }
+.bf-linha-continua--fim { right: auto; width: var(--linha-fim, 60%); border-radius: 0 99px 99px 0; }
+.bf-linha-continua--inicio { left: var(--linha-inicio, 80px); border-radius: 99px 0 0 99px; }
+
+/* Lista de verificação em linhas (sem cartão), para respostas com vários itens. */
+.bf-lista { display: grid; gap: 0; width: 100%; list-style: none; }
+.bf-lista li { display: flex; align-items: center; gap: 22px; padding: 22px 0; border-bottom: 2px solid rgb(255 255 255 / 0.12); font-size: 38px; font-weight: 500; line-height: 1.15; }
+.bf-lista li:first-child { border-top: 2px solid rgb(255 255 255 / 0.12); }
+.bf-lista .bf-check { font-size: 40px; }
+
+/* Etiquetas em linha (áreas, características). */
+.bf-chips { display: flex; flex-wrap: wrap; gap: 14px; list-style: none; }
+.bf-chip { padding: 16px 26px 17px; border: 2px solid rgb(255 255 255 / 0.22); border-radius: 999px; background: rgb(10 22 40 / 0.55); backdrop-filter: blur(14px); font-size: 32px; font-weight: 600; line-height: 1; white-space: nowrap; }
+
+/* Número com unidade (540 h): número aceso, unidade e explicação ao lado. */
+.bf-numero { display: flex; align-items: flex-end; gap: 26px; }
+.bf-numero__valor { font-family: var(--fonte-titulo); font-size: var(--numero, 250px); font-weight: 250; font-stretch: 115%; line-height: 0.78; letter-spacing: -0.02em; color: var(--cor-amarelo); text-shadow: var(--brilho); }
+.bf-numero__unidade { padding-bottom: 8px; font-size: 40px; font-weight: 800; line-height: 1; letter-spacing: 0.04em; text-transform: uppercase; }
+.bf-numero__unidade small { display: block; margin-top: 8px; font-size: 28px; font-weight: 400; letter-spacing: 0; text-transform: none; color: rgb(255 255 255 / 0.8); }
+
+/* Barra proporcional (420 + 120 = 540). Larguras em fr no HTML. */
+.bf-barra { display: grid; gap: 10px; width: 100%; height: 14px; }
+.bf-barra i { border-radius: 99px; background: rgb(255 255 255 / 0.85); }
+.bf-barra i.acesa { background: var(--cor-amarelo); box-shadow: 0 0 14px rgb(var(--luz-quente-rgb) / 0.7); }
+.bf-barra-legenda { display: flex; justify-content: space-between; width: 100%; margin-top: 18px; font-size: 30px; font-weight: 500; }
+.bf-barra-legenda b { font-weight: 800; }
+.bf-barra-legenda .acesa b { color: var(--cor-amarelo); }
+
+/* Carrossel v3 (02, 05 e seguintes): foto em todos os slides, a dissolver-se no azul-noite; cabeçalho com
+   logótipo e progresso; corpo ancorado em baixo; rodapé com a linha de luz contínua de slide para slide. */
+.bf-car__foto { --fusao-inicio: 30%; --fusao-fim: 68%; object-position: 50% 20%; }
+.bf-car__topo-sombra { position: absolute; inset: 0 0 auto; height: 300px; pointer-events: none; background: linear-gradient(to bottom, rgb(10 22 40 / 0.7), rgb(10 22 40 / 0)); }
+:where(.bf-car) .bf-h { --t: 84px; }
+.bf-car .bf-apoio { max-width: 23em; }
+
+/* Rodapé com a linha de luz no lugar do filete. A linha ocupa a largura toda nos slides do meio,
+   começa na margem na capa (--inicio) e acaba a meio no último slide (--fim): a sequência liga-se ao deslizar. */
+.bf-rodape--linha { position: relative; border-top: 0; padding-top: 32px; }
+.bf-rodape--linha::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: calc(var(--margem) * -1);
+  right: calc(var(--margem) * -1);
+  height: 4px;
+  background: var(--cor-amarelo);
+  box-shadow: 0 0 10px rgb(var(--luz-quente-rgb) / 0.8), 0 0 36px rgb(var(--luz-quente-rgb) / 0.4);
+}
+.bf-rodape--inicio::before { left: 0; border-radius: 99px 0 0 99px; }
+.bf-rodape--fim::before { right: auto; width: calc(var(--margem) + 52%); border-radius: 0 99px 99px 0; }
+
+/* "Deslize" com seta desenhada. */
+.bf-deslize { display: inline-flex; align-items: center; gap: 16px; font-size: 24px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cor-amarelo); white-space: nowrap; }
+.bf-deslize::after { content: ""; width: 34px; height: 3px; background: currentColor; box-shadow: 0 0 8px rgb(var(--luz-quente-rgb) / 0.7); }
+.bf-deslize i { display: none; }
+
+/* Selo de requisito: pílula com visto (licenciatura obrigatória). */
+.bf-requisito { display: inline-flex; align-items: center; gap: 16px; padding: 16px 26px 17px 18px; border: 2px solid rgb(255 255 255 / 0.22); border-radius: 999px; background: rgb(10 22 40 / 0.55); backdrop-filter: blur(14px); font-size: 30px; font-weight: 700; line-height: 1; white-space: nowrap; }
+.bf-requisito .bf-check { font-size: 36px; }
+
+/* Fotos de banco (Pexels, 2026-11-18): tratamento comum para ficarem na luz da campanha —
+   menos saturação e brilho, e uma tinta azul-noite em multiplicação por cima (.bf-tinta). */
+.bf-foto-banco { filter: saturate(0.78) brightness(0.9) contrast(1.06); }
+/* Janela: a foto ocupa só a faixa de cima (altura --janela-h) e dissolve-se na metade inferior dessa faixa.
+   Serve para fotos de banco com o sujeito ao centro: o sujeito sobe para cima do texto sem esticar nada. */
+.bf-foto-janela { inset: 0 0 auto 0; height: var(--janela-h, 900px); --fusao-inicio: 48%; --fusao-fim: 98%; }
+.bf-tinta { position: absolute; inset: 0; pointer-events: none; height: var(--janela-h, 100%); bottom: auto; background: rgb(var(--tinta-rgb, 50 90 160) / var(--tinta-a, 0.3)); mix-blend-mode: multiply; }
+
+/* Preço v3 (08, 09, 10): o 499 € é o herói — numeral cheio e aceso, condição de pagamento colada por baixo
+   (nunca separada do preço). Preço habitual riscado, pequeno, por cima (só com a comparação validada). */
+.bf-preco { display: grid; justify-items: center; width: 100%; text-align: center; }
+.bf-preco__habitual { margin-bottom: 6px; font-size: 34px; font-weight: 400; color: var(--cor-apoio); }
+.bf-preco__habitual s { font-weight: 700; color: var(--cor-branco); text-decoration-color: var(--cor-amarelo); text-decoration-thickness: 4px; }
+.bf-preco__valor {
+  display: flex;
+  align-items: flex-start;
+  font-family: var(--fonte-titulo);
+  font-size: var(--preco, 380px);
+  font-weight: 800;
+  line-height: 0.8;
+  letter-spacing: -0.045em;
+  color: var(--cor-amarelo);
+  text-shadow: 0 0 0.12em rgb(var(--luz-quente-rgb) / 0.55), 0 0 0.4em rgb(var(--luz-quente-rgb) / 0.25);
+  font-variant-numeric: lining-nums;
+}
+.bf-preco__moeda { margin: 0.06em 0 0 0.05em; font-size: 0.34em; letter-spacing: 0; }
+.bf-preco__condicao {
+  margin-top: 28px;
+  padding: 20px 34px 22px;
+  border-radius: 14px;
+  background: var(--cor-branco);
+  color: var(--cor-preto);
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 0 50px rgb(255 255 255 / 0.15);
+}
+
+/* Fita de segurança (urgência, 10): faixa amarela inclinada com texto preto e bordas zebradas. */
+.bf-fita {
+  position: absolute;
+  left: -120px;
+  right: -120px;
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  padding: 26px 0 28px;
+  background:
+    repeating-linear-gradient(-45deg, var(--cor-preto) 0 22px, var(--cor-amarelo) 22px 44px) top / 100% 12px no-repeat,
+    repeating-linear-gradient(-45deg, var(--cor-preto) 0 22px, var(--cor-amarelo) 22px 44px) bottom / 100% 12px no-repeat,
+    var(--cor-amarelo);
+  color: var(--cor-preto);
+  font-family: var(--fonte-titulo);
+  font-size: 40px;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 0 60px rgb(var(--luz-quente-rgb) / 0.35);
+  transform: rotate(var(--fita-angulo, -5deg));
+}
+.bf-fita span { display: inline-flex; align-items: center; gap: 48px; }
+.bf-fita span + span::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: var(--cor-preto); }
+
+/* ───────────────────────────────────────────────────────────────────────────────────────────────
+   Stories v3 (2026-11-18): o mesmo padrão do feed adaptado a 1080 × 1920. Cabeçalho (logótipo + etiqueta)
+   no topo da área segura; foto em janela no topo, a dissolver-se no fundo; corpo ancorado em baixo;
+   zona do autocolante dentro do corpo; rodapé com a linha de luz (curso ou requisito à esquerda, ação à direita).
+   Três tipos de ecrã: foto (.bf-st), centrado (.bf-st--centro) e preço (.bf-st--preco, cartão do 08).
+   ─────────────────────────────────────────────────────────────────────────────────────────────── */
+:where(body[data-formato="story"]) { --logo: 230px; --margem: 64px; }
+.bf-st { --st-fundo: 10 22 40; }
+.bf-st.tema-preto { --st-fundo: 7 9 13; }
+.bf-st .bf-grelha { row-gap: 44px; }
+
+/* Foto em janela: ocupa o topo (--janela-h) e dissolve-se no fundo. */
+.bf-st__foto { inset: 0 0 auto 0; height: var(--janela-h, 1180px); --fusao-inicio: 44%; --fusao-fim: 98%; }
+.bf-st .bf-tinta { height: var(--janela-h, 1180px); }
+.bf-st__topo-sombra { position: absolute; inset: 0 0 auto; height: 560px; pointer-events: none; background: linear-gradient(to bottom, rgb(var(--st-fundo) / 0.78), rgb(var(--st-fundo) / 0)); }
+
+:where(.bf-st) .bf-h { --t: 100px; }
+.bf-st .bf-apoio { max-width: 21em; font-size: 40px; }
+.bf-st .bf-nota { margin-top: 20px; font-size: 30px; font-weight: 400; line-height: 1.3; color: var(--cor-apoio); }
+.bf-st .bf-autocolante { width: 100%; margin-top: 48px; border-radius: 28px; }
+.bf-st .bf-rodape .bf-cta { font-size: 28px; }
+.bf-st .bf-rodape .bf-requisito { font-size: 28px; padding: 14px 24px 15px 16px; }
+.bf-st .bf-rodape .bf-requisito .bf-check { font-size: 32px; }
+.bf-st .bf-lista { margin-top: 36px; }
+.bf-st .bf-lista li { font-size: 40px; }
+.bf-st .bf-lista b { color: var(--cor-amarelo); font-weight: 800; }
+
+/* Centrado (contagem e assinatura). */
+.bf-st--centro .bf-corpo,
+.bf-st--preco .bf-corpo { align-self: center; justify-items: center; text-align: center; }
+.bf-st--centro .bf-apoio,
+.bf-st--preco .bf-apoio { margin-inline: auto; }
+.bf-st--centro .bf-assinatura,
+.bf-st--preco .bf-assinatura { justify-items: center; }
+
+/* Preço: fundo da linha de luz suavemente desfocado (a linha nítida é a do cartão); cartão escuro do 08. */
+.bf-st__fundo-preco { filter: blur(6px) brightness(0.8) saturate(0.9); transform: scale(1.04); }
+.bf-st__velatura-preco { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to bottom, rgb(7 9 13 / 0.9) 0%, rgb(7 9 13 / 0.55) 30%, rgb(7 9 13 / 0.45) 55%, rgb(7 9 13 / 0.85) 78%, rgb(7 9 13 / 0.95) 100%); }
+.bf-st--preco .bf-horizonte { margin-top: 48px; --horizonte: 52%; }
+.bf-st--preco .bf-oferta { --oferta-largura: 860px; --preco: 290px; padding-top: 40px; }
+.bf-st--preco .bf-oferta__habitual { font-size: 34px; }
+.bf-st__curso { margin-top: 22px; font-size: 27px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgb(255 255 255 / 0.85); }
+
+/* Fundo limpo dos ecrãs centrados (como o post 07): bokeh desfocado só nas bordas. */
+.bf-st__bokeh { filter: blur(14px) saturate(0.85) brightness(0.8); transform: scale(1.08); opacity: 0.55;
+  -webkit-mask-image: radial-gradient(ellipse 66% 50% at 50% 48%, transparent 35%, #000 100%);
+          mask-image: radial-gradient(ellipse 66% 50% at 50% 48%, transparent 35%, #000 100%); }
+/* A foto da linha de luz desce em cada ecrã de preço até a sua linha coincidir com a do cartão (uma só linha);
+   o topo que fica a descoberto dissolve-se no preto. */
+.bf-st__fundo-preco { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 360px); mask-image: linear-gradient(to bottom, transparent 0, #000 360px); }
+
+/* ───────────────────────────────────────────────────────────────────────────────────────────────
+   Simulação dos autocolantes do Instagram (2026-11-18). Só para revisão: aparece no navegador e nas prévias
+   (<html data-simulacao="autocolantes">), nunca na exportação — o autocolante é colocado no Instagram.
+   Marcação: <div class="bf-autocolante" data-autocolante="sondagem|perguntas|contagem|link|partilha">
+   com um .bf-sim dentro. Aspeto aproximado ao do Instagram (cartões brancos, letra do sistema).
+   ─────────────────────────────────────────────────────────────────────────────────────────────── */
+.bf-sim { display: none; }
+:is(html[data-simulacao="autocolantes"], html:not([data-modo="render"])) .bf-autocolante[data-autocolante] {
+  position: relative; display: grid; place-items: center; outline: 2px dashed rgb(255 255 255 / 0.28); outline-offset: -2px; border-radius: 28px;
+}
+:is(html[data-simulacao="autocolantes"], html:not([data-modo="render"])) .bf-autocolante[data-autocolante]::before {
+  content: "Simulação do autocolante do Instagram — não sai na arte";
+  position: absolute; top: 12px; left: 18px;
+  font: 600 20px/1 var(--fonte-texto); letter-spacing: 0.02em; color: rgb(255 255 255 / 0.55);
+}
+:is(html[data-simulacao="autocolantes"], html:not([data-modo="render"])) .bf-sim {
+  display: grid; justify-items: stretch; gap: 14px; margin-top: 46px;
+  font-family: var(--fonte-texto); color: #111; text-transform: none; letter-spacing: 0; text-align: center;
+  background: #fff; border-radius: 30px; box-shadow: 0 18px 50px rgb(0 0 0 / 0.45);
+}
+.bf-sim--sondagem { width: 640px; padding: 22px; }
+.bf-sim--sondagem span { padding: 22px; border-radius: 18px; background: #efefef; font-size: 40px; font-weight: 700; }
+.bf-sim--perguntas { width: 700px; overflow: hidden; gap: 0; }
+.bf-sim--perguntas b { padding: 34px 30px 30px; background: linear-gradient(135deg, #f7c31f, #f39a1e); font-size: 40px; font-weight: 700; color: #111; }
+.bf-sim--perguntas span { margin: 26px; padding: 24px; border-radius: 16px; background: #efefef; font-size: 32px; color: #8a8a8a; }
+.bf-sim--contagem { width: 700px; padding: 30px 30px 34px; gap: 22px; }
+.bf-sim--contagem b { font-size: 36px; font-weight: 800; }
+.bf-sim--contagem div { display: flex; justify-content: center; gap: 14px; }
+.bf-sim--contagem i { display: grid; gap: 6px; padding: 14px 22px; border-radius: 14px; background: #efefef; font-style: normal; font-size: 52px; font-weight: 700; }
+.bf-sim--contagem i small { font-size: 20px; font-weight: 500; color: #777; }
+:is(html[data-simulacao="autocolantes"], html:not([data-modo="render"])) .bf-sim--link { display: inline-flex; align-items: center; gap: 16px; padding: 22px 36px; border-radius: 18px; font-size: 34px; font-weight: 700; color: #2a6fdb; text-transform: uppercase; }
+/* Nota: nada de "display … !important" nas variantes — escondia-se mal na exportação (corrigido em 2026-11-18). */
+.bf-sim--link::before { content: "🔗"; font-size: 34px; }
+:is(html[data-simulacao="autocolantes"], html:not([data-modo="render"])) .bf-sim--partilha { width: 300px; padding: 0 0 12px; gap: 0; border-radius: 20px; overflow: hidden; text-align: left; }
+.bf-sim--partilha b { padding: 12px 16px; font-size: 22px; font-weight: 700; }
+.bf-sim--partilha i { height: 300px; background: var(--partilha) center / cover no-repeat; }
+.bf-sim--partilha small { padding: 10px 16px 0; font-size: 18px; color: #555; }

@@ -1,0 +1,318 @@
+{
+  "versao": 1,
+  "tipo": "campanha",
+  "marca": "conclusao",
+  "id": "ano-novo-2027",
+  "nome": "Ano Novo 2027",
+  "criadoEm": "2026-12-14T17:58:43.675Z",
+  "documentos": {
+    "campanha": "campanha.md",
+    "planoEditorial": "plano-editorial.md",
+    "dadosAprovados": "dados-aprovados.md"
+  },
+  "orcamento": {
+    "limiteUSD": 20
+  },
+  "fases": [
+    "fecho-do-ano",
+    "ano-novo",
+    "consideracao",
+    "ultima-semana"
+  ],
+  "assets": [],
+  "publicacoes": [
+    {
+      "id": "01-abertura",
+      "formato": "feed",
+      "familia": "promocional",
+      "caminho": "pecas/feed/01-abertura",
+      "fase": "fecho-do-ano",
+      "data": "2026-12-16",
+      "estado": "planejada",
+      "dependencias": {
+        "dados": [
+          "preco-campanha",
+          "condicao-pagamento",
+          "inicio-campanha",
+          "fim-campanha",
+          "requisito-acesso",
+          "duracao",
+          "homologacao",
+          "iva-precos",
+          "landing-page",
+          "preco-habitual",
+          "comparacao-precos"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": null,
+        "submetida": null,
+        "aprovada": null,
+        "exportada": null
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-12-14T18:07:25.239Z",
+          "de": null,
+          "para": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "02-tudo-sobre-o-curso",
+      "formato": "carrossel",
+      "familia": "informativo",
+      "caminho": "pecas/feed/02-tudo-sobre-o-curso",
+      "fase": "fecho-do-ano",
+      "data": "2026-12-29",
+      "estado": "planejada",
+      "dependencias": {
+        "dados": [
+          "requisito-acesso",
+          "regime",
+          "duracao",
+          "conteudos",
+          "homologacao",
+          "landing-page"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": null,
+        "submetida": null,
+        "aprovada": null,
+        "exportada": null
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-12-14T18:07:26.080Z",
+          "de": null,
+          "para": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "03-2027-comecou",
+      "formato": "feed",
+      "familia": "promocional",
+      "caminho": "pecas/feed/03-2027-comecou",
+      "fase": "ano-novo",
+      "data": "2027-01-04",
+      "estado": "planejada",
+      "dependencias": {
+        "dados": [
+          "preco-campanha",
+          "condicao-pagamento",
+          "fim-campanha",
+          "requisito-acesso",
+          "duracao",
+          "homologacao",
+          "iva-precos",
+          "landing-page",
+          "preco-habitual",
+          "comparacao-precos"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": null,
+        "submetida": null,
+        "aprovada": null,
+        "exportada": null
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-12-14T18:07:26.742Z",
+          "de": null,
+          "para": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "04-duvidas",
+      "formato": "carrossel",
+      "familia": "informativo",
+      "caminho": "pecas/feed/04-duvidas",
+      "fase": "consideracao",
+      "data": "2027-01-14",
+      "estado": "planejada",
+      "dependencias": {
+        "dados": [
+          "preco-campanha",
+          "condicao-pagamento",
+          "fim-campanha",
+          "requisito-acesso",
+          "duracao",
+          "regime",
+          "iva-precos",
+          "landing-page"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": null,
+        "submetida": null,
+        "aprovada": null,
+        "exportada": null
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-12-14T18:07:27.397Z",
+          "de": null,
+          "para": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "05-ultima-semana",
+      "formato": "feed",
+      "familia": "promocional",
+      "caminho": "pecas/feed/05-ultima-semana",
+      "fase": "ultima-semana",
+      "data": "2027-01-25",
+      "estado": "planejada",
+      "dependencias": {
+        "dados": [
+          "preco-campanha",
+          "condicao-pagamento",
+          "fim-campanha",
+          "requisito-acesso",
+          "duracao",
+          "homologacao",
+          "iva-precos",
+          "landing-page",
+          "preco-habitual",
+          "comparacao-precos"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": null,
+        "submetida": null,
+        "aprovada": null,
+        "exportada": null
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-12-14T18:07:28.001Z",
+          "de": null,
+          "para": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "06-ultimo-dia",
+      "formato": "feed",
+      "familia": "promocional",
+      "caminho": "pecas/feed/06-ultimo-dia",
+      "fase": "ultima-semana",
+      "data": "2027-01-31",
+      "estado": "planejada",
+      "dependencias": {
+        "dados": [
+          "preco-campanha",
+          "condicao-pagamento",
+          "fim-campanha",
+          "requisito-acesso",
+          "duracao",
+          "homologacao",
+          "iva-precos",
+          "landing-page",
+          "preco-habitual",
+          "comparacao-precos"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": null,
+        "submetida": null,
+        "aprovada": null,
+        "exportada": null
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-12-14T18:07:28.610Z",
+          "de": null,
+          "para": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "s01-abertura",
+      "formato": "story",
+      "familia": "promocional",
+      "caminho": "pecas/stories/s01-abertura",
+      "fase": "fecho-do-ano",
+      "data": "2026-12-16",
+      "estado": "planejada",
+      "dependencias": {
+        "dados": [
+          "preco-campanha",
+          "condicao-pagamento",
+          "fim-campanha",
+          "requisito-acesso",
+          "iva-precos",
+          "landing-page",
+          "preco-habitual",
+          "comparacao-precos"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": null,
+        "submetida": null,
+        "aprovada": null,
+        "exportada": null
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-12-14T18:07:29.212Z",
+          "de": null,
+          "para": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "s02-ultimo-dia",
+      "formato": "story",
+      "familia": "promocional",
+      "caminho": "pecas/stories/s02-ultimo-dia",
+      "fase": "ultima-semana",
+      "data": "2027-01-31",
+      "estado": "planejada",
+      "dependencias": {
+        "dados": [
+          "preco-campanha",
+          "condicao-pagamento",
+          "fim-campanha",
+          "requisito-acesso",
+          "iva-precos",
+          "landing-page"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": null,
+        "submetida": null,
+        "aprovada": null,
+        "exportada": null
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-12-14T18:07:29.807Z",
+          "de": null,
+          "para": "planejada"
+        }
+      ]
+    }
+  ]
+}

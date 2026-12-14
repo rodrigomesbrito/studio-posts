@@ -1,0 +1,435 @@
+{
+  "versao": 1,
+  "tipo": "campanha",
+  "marca": "demo",
+  "id": "semana-aberta",
+  "nome": "Semana Aberta (demonstração)",
+  "criadoEm": "2026-11-03T14:09:44.396Z",
+  "documentos": {
+    "campanha": "campanha.md",
+    "planoEditorial": "plano-editorial.md",
+    "dadosAprovados": "dados-aprovados.md"
+  },
+  "orcamento": {
+    "limiteUSD": 2
+  },
+  "fases": [
+    "interesse",
+    "confianca",
+    "conversao"
+  ],
+  "assets": [
+    {
+      "id": "textura-papel",
+      "arquivo": "assets/aprovados/textura-papel.png",
+      "tipo": "textura",
+      "origem": "gerada localmente por código (ruído procedural) para a demonstração — sem direitos de terceiros",
+      "geracaoId": null,
+      "publicavel": true,
+      "aprovadoEm": "2026-11-03T14:11:30.534Z",
+      "sha256": "e58fc2b76b663e931e241ce8d3dbcdf9a91a9054a31a6a5d83b6bddfd96438f7"
+    },
+    {
+      "id": "foto-oficina",
+      "arquivo": "assets/aprovados/foto-oficina.png",
+      "tipo": "foto",
+      "origem": "OpenAI gpt-image-2.5-flare · low · geração g-20261103-155319-727ced (assets/rascunhos/teste-api-sala-20261103-155319-1.png)",
+      "geracaoId": "g-20261103-155319-727ced",
+      "publicavel": true,
+      "aprovadoEm": "2026-11-03T18:54:40.565Z",
+      "sha256": "b9ad4a637af8fdf95e98b801fe6073380954ec133e1522f917299d65ed88f070"
+    }
+  ],
+  "publicacoes": [
+    {
+      "id": "01-abertura",
+      "formato": "feed",
+      "familia": "teaser",
+      "caminho": "pecas/feed/01-abertura",
+      "fase": "interesse",
+      "data": null,
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "datas-semana-aberta"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-03T14:25:23.796Z",
+          "hash": "d6d7b36bd1ddcdb891f2c8f99540dfed067e51edb80bdb8919b7aaf3af736baf",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-03T14:15:04.192Z",
+          "hash": "d6d7b36bd1ddcdb891f2c8f99540dfed067e51edb80bdb8919b7aaf3af736baf"
+        },
+        "aprovada": {
+          "em": "2026-11-03T14:15:20.864Z",
+          "hash": "d6d7b36bd1ddcdb891f2c8f99540dfed067e51edb80bdb8919b7aaf3af736baf"
+        },
+        "exportada": {
+          "em": "2026-11-03T14:15:27.603Z",
+          "hash": "d6d7b36bd1ddcdb891f2c8f99540dfed067e51edb80bdb8919b7aaf3af736baf",
+          "arquivos": [
+            "final/post.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T14:09:45.698Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T14:10:01.220Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-03T14:15:04.193Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-03T14:15:20.865Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada",
+          "motivo": "demonstração: aprovado pelo Claude só para testar o fluxo (marca fictícia)"
+        },
+        {
+          "em": "2026-11-03T14:15:27.603Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "02-metodo",
+      "formato": "feed",
+      "familia": "institucional",
+      "caminho": "pecas/feed/02-metodo",
+      "fase": "confianca",
+      "data": null,
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-03T14:25:25.590Z",
+          "hash": "997375b50f0dd3ffa9f1fd0cf8517b5b977ce3d986fe84c0857d0b267fb189fe",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-03T14:15:05.055Z",
+          "hash": "997375b50f0dd3ffa9f1fd0cf8517b5b977ce3d986fe84c0857d0b267fb189fe"
+        },
+        "aprovada": {
+          "em": "2026-11-03T14:15:21.597Z",
+          "hash": "997375b50f0dd3ffa9f1fd0cf8517b5b977ce3d986fe84c0857d0b267fb189fe"
+        },
+        "exportada": {
+          "em": "2026-11-03T14:15:28.668Z",
+          "hash": "997375b50f0dd3ffa9f1fd0cf8517b5b977ce3d986fe84c0857d0b267fb189fe",
+          "arquivos": [
+            "final/post.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T14:09:46.635Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T14:10:01.943Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-03T14:15:05.056Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-03T14:15:21.599Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada",
+          "motivo": "demonstração: aprovado pelo Claude só para testar o fluxo (marca fictícia)"
+        },
+        {
+          "em": "2026-11-03T14:15:28.668Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "03-guia",
+      "formato": "carrossel",
+      "familia": "informativo",
+      "caminho": "pecas/feed/03-guia",
+      "fase": "confianca",
+      "data": null,
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "datas-semana-aberta"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-03T14:25:34.475Z",
+          "hash": "7952a9c108221fb4e0c9cf5ecd0c7eeb716ce48c1b6d9d35ae90d028c7bf1b67",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-03T14:15:05.956Z",
+          "hash": "7952a9c108221fb4e0c9cf5ecd0c7eeb716ce48c1b6d9d35ae90d028c7bf1b67"
+        },
+        "aprovada": {
+          "em": "2026-11-03T14:15:22.793Z",
+          "hash": "7952a9c108221fb4e0c9cf5ecd0c7eeb716ce48c1b6d9d35ae90d028c7bf1b67"
+        },
+        "exportada": {
+          "em": "2026-11-03T14:15:30.747Z",
+          "hash": "7952a9c108221fb4e0c9cf5ecd0c7eeb716ce48c1b6d9d35ae90d028c7bf1b67",
+          "arquivos": [
+            "final/slide-01.png",
+            "final/slide-02.png",
+            "final/slide-03.png",
+            "final/slide-04.png",
+            "final/slide-05.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T14:09:47.348Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T14:10:02.682Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-03T14:15:05.956Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-03T14:15:22.794Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada",
+          "motivo": "demonstração: aprovado pelo Claude só para testar o fluxo (marca fictícia)"
+        },
+        {
+          "em": "2026-11-03T14:15:30.747Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "s01-convite",
+      "formato": "story",
+      "familia": "promocional",
+      "caminho": "pecas/stories/s01-convite",
+      "fase": "conversao",
+      "data": null,
+      "estado": "exportada",
+      "dependencias": {
+        "dados": [
+          "datas-semana-aberta",
+          "aula-experimental",
+          "vagas-por-turma"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-03T14:26:46.330Z",
+          "hash": "80469da64a04c0879587a550813170e9e6efe64268501d17e6d0593951963ec6",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": {
+          "em": "2026-11-03T14:27:01.477Z",
+          "hash": "80469da64a04c0879587a550813170e9e6efe64268501d17e6d0593951963ec6"
+        },
+        "aprovada": {
+          "em": "2026-11-03T14:27:02.342Z",
+          "hash": "80469da64a04c0879587a550813170e9e6efe64268501d17e6d0593951963ec6"
+        },
+        "exportada": {
+          "em": "2026-11-03T14:27:05.637Z",
+          "hash": "80469da64a04c0879587a550813170e9e6efe64268501d17e6d0593951963ec6",
+          "arquivos": [
+            "final/story.png",
+            "final/legenda.md"
+          ]
+        }
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T14:09:48.120Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T14:10:03.424Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-03T14:15:06.890Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-03T14:15:23.442Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada",
+          "motivo": "demonstração: aprovado pelo Claude só para testar o fluxo (marca fictícia)"
+        },
+        {
+          "em": "2026-11-03T14:15:32.089Z",
+          "de": "aprovada",
+          "para": "exportada"
+        },
+        {
+          "em": "2026-11-03T14:26:14.292Z",
+          "de": "exportada",
+          "para": "em-producao",
+          "motivo": "correção de especificidade no CSS de formato (oferta não aumentava)"
+        },
+        {
+          "em": "2026-11-03T14:27:01.477Z",
+          "de": "em-producao",
+          "para": "aguardando-aprovacao"
+        },
+        {
+          "em": "2026-11-03T14:27:02.343Z",
+          "de": "aguardando-aprovacao",
+          "para": "aprovada",
+          "motivo": "demonstração: aprovado pelo Claude só para testar o fluxo (marca fictícia)"
+        },
+        {
+          "em": "2026-11-03T14:27:05.638Z",
+          "de": "aprovada",
+          "para": "exportada"
+        }
+      ]
+    },
+    {
+      "id": "04-preco",
+      "formato": "feed",
+      "familia": "promocional",
+      "caminho": "pecas/feed/04-preco",
+      "fase": "conversao",
+      "data": null,
+      "estado": "bloqueada",
+      "dependencias": {
+        "dados": [
+          "preco-curso"
+        ],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-03T14:25:38.745Z",
+          "hash": "5e0971c3986241d506ea193301a61966eba21539e34798aa63db215d0620f81a",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": null,
+        "aprovada": null,
+        "exportada": null
+      },
+      "bloqueio": {
+        "motivo": "preço do curso pendente em dados-aprovados.md",
+        "em": "2026-11-03T14:15:03.427Z",
+        "estadoAnterior": "em-producao"
+      },
+      "historico": [
+        {
+          "em": "2026-11-03T14:09:48.941Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T14:10:04.141Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        },
+        {
+          "em": "2026-11-03T14:15:03.429Z",
+          "de": "em-producao",
+          "para": "bloqueada",
+          "motivo": "preço do curso pendente em dados-aprovados.md"
+        }
+      ]
+    },
+    {
+      "id": "05-oficina",
+      "formato": "feed",
+      "familia": "institucional",
+      "caminho": "pecas/feed/05-oficina",
+      "fase": "confianca",
+      "data": null,
+      "estado": "em-producao",
+      "dependencias": {
+        "dados": [],
+        "publicacoes": []
+      },
+      "revisao": {
+        "ultimaPrevia": {
+          "em": "2026-11-03T18:55:51.285Z",
+          "hash": "6923710692921107969ba44679bd4bdb1066a6b74b3dc3450c872ea12c9e0878",
+          "erros": 0,
+          "avisos": 0
+        },
+        "submetida": null,
+        "aprovada": null,
+        "exportada": null
+      },
+      "bloqueio": null,
+      "historico": [
+        {
+          "em": "2026-11-03T18:54:41.755Z",
+          "de": null,
+          "para": "planejada"
+        },
+        {
+          "em": "2026-11-03T18:54:59.862Z",
+          "de": "planejada",
+          "para": "em-producao",
+          "motivo": "primeira prévia gerada"
+        }
+      ]
+    }
+  ]
+}

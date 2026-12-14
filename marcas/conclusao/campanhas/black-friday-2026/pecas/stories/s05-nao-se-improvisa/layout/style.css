@@ -1,0 +1,10 @@
+/* s05-nao-se-improvisa — Autoridade (20/11): coerente com o post 03.
+   Padrão v3 dos Stories (2026-11-18): sistema comum em campanha.css (.bf-st…); aqui só o que é desta peça. */
+
+.s05--1 { --janela-h: 1060px; }
+.s05--1 .s05__foto { object-position: 50% 12%; }
+
+.s05__titulo { --t: 104px; }
+.s05__trio { margin-top: 40px; }
+.s05__trio .bf-chip:first-child { border-color: rgb(var(--luz-quente-rgb) / 0.7); color: var(--cor-amarelo); }
+.s05__pergunta { --t: 80px; }

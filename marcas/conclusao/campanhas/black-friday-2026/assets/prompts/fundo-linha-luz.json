@@ -1,0 +1,9 @@
+{
+  "nome": "fundo-linha-luz",
+  "objetivo": "Fundo criativo das peças de preço (post 08, post 10, Stories s10 e s13): o conceito \"Linha de luz\" em fotografia. Sem pessoas. A linha atravessa a imagem na horizontal a ~55–60 % da altura, para alinhar com a linha de luz do cartão do preço; centro escuro e calmo para o 499 €.",
+  "perfil": "exploracao",
+  "prompt": "Minimal cinematic photograph of an empty, dark industrial floor at night: smooth polished dark concrete with subtle reflections, seen from a low camera angle. A single thin glowing safety-yellow line painted on the floor runs horizontally across the whole frame at about 57 percent of the image height, softly emitting warm amber light that reflects on the concrete. Behind it, a deep navy-black space with very faint out-of-focus warm lights of a distant warehouse and a light haze. Large calm dark areas above and below the line, perfect for typography. Premium, sober, high contrast, palette of black and deep navy with one warm yellow accent. No people, no text, no logos, no signs, no symbols, no numbers.",
+  "n": 2,
+  "tamanho": "1024x1536",
+  "fundo": "auto"
+}

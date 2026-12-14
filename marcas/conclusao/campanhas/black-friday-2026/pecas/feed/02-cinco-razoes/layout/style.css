@@ -1,0 +1,42 @@
+/* 02 — Cinco razões (v3, 2026-11-18). Estrutura comum de carrossel em campanha.css (.bf-car): foto em todos os
+   slides a dissolver-se no azul-noite, "Razão 0X" como secção, linha de luz contínua no rodapé. */
+
+/* Capa: "5 razões" enorme, com o 5 aceso; o resto do título por baixo, mais pequeno. */
+.c02__capa { display: grid; justify-items: start; row-gap: 22px; }
+.c02__capa-l1 { display: flex; align-items: baseline; gap: 26px; font-size: 150px; line-height: 0.86; }
+.c02__cinco { font-size: 1.9em; font-weight: 240; font-stretch: 120%; line-height: 0.7; letter-spacing: 0; text-shadow: var(--brilho); margin-left: -0.05em; }
+.c02__capa-l2 { max-width: 13em; font-size: 64px; line-height: 1; }
+.c02--1 .c02__foto { object-position: 50% 10%; --fusao-inicio: 30%; --fusao-fim: 62%; }
+
+/* Fotos: enquadramento por slide. */
+.c02--2 .c02__foto { object-position: 40% 20%; }
+.c02--3 .c02__foto { object-position: 50% 30%; }
+.c02--4 .c02__foto { object-position: 50% 30%; --fusao-inicio: 20%; --fusao-fim: 48%; }
+.c02--5 .c02__foto { object-position: 60% 10%; --fusao-inicio: 18%; --fusao-fim: 46%; }
+.c02--6 .c02__foto { object-position: 50% 100%; transform: translateY(-26%); --fusao-inicio: 62%; --fusao-fim: 86%; }
+.c02--7 .c02__foto { object-position: 50% 40%; --fusao-inicio: 26%; --fusao-fim: 62%; }
+
+/* A luz quente muda de lado a cada slide (ritmo). */
+.c02__luz { --luz-fria-a: 0.16; --luz-quente-a: 0.14; }
+.c02--2 .c02__luz, .c02--4 .c02__luz, .c02--6 .c02__luz { --luz-quente: 100% 80%; }
+.c02--3 .c02__luz, .c02--5 .c02__luz, .c02--7 .c02__luz { --luz-quente: 0% 80%; }
+
+.c02__chips { margin-top: 30px; }
+
+.c02__numero { margin: 36px 0 30px; }
+
+.c02__fecho { --t: 80px; }
+.c02__acoes { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: 100%; margin-top: 40px; }
+.c02__acoes .bf-cta { font-size: 30px; }
+
+/* Fotos de banco (2026-11-18): janela no topo, enquadrada por slide. */
+.c02--3 { --janela-h: 900px; } .c02--3 .c02__foto { object-position: 50% 89%; }
+.c02--4 { --janela-h: 720px; } .c02--4 .c02__foto { object-position: 50% 6%; }
+.c02--5 { --janela-h: 680px; } .c02--5 .c02__foto { object-position: 50% 60%; }
+.c02--3 .c02__foto, .c02--4 .c02__foto, .c02--5 .c02__foto { --fusao-inicio: 48%; --fusao-fim: 98%; }
+.c02--5 .c02__foto { object-position: 50% 40%; }
+.c02--5 .c02__foto { object-position: 50% 50%; filter: saturate(0.8) brightness(1.1) contrast(1.05); }
+
+/* Slide 4 com a imagem do usuário (técnico com tablet): rosto e tablet acima do título. */
+.c02--4 { --janela-h: 740px; } .c02--4 .c02__foto { object-position: 50% 4%; filter: saturate(0.7) brightness(0.86) contrast(1.06); }
+.c02--4 .c02__foto { transform: scaleX(-1); } /* espelhada: o técnico passa para a direita e o logótipo fica livre */

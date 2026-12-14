@@ -1,0 +1,38 @@
+/* Escola Demo (fictícia) — identidade INVENTADA apenas para demonstrar o Studio Posts.
+   Universo: material de estudo. Tinta de caneta azul em vez de preto, papel frio de folha de exame,
+   e o marca-texto amarelo como único acento — sempre sobre palavras-chave, nunca decorativo. */
+
+:root {
+  --cor-fundo: #e6ebee;
+  --cor-tinta: #172463;
+  --cor-destaque: #f2de4b;
+  --cor-sobre-destaque: #172463;
+  --cor-apoio: #4f5b8a;
+  --cor-suave: #c9d2da;
+  --raio: 0px;
+}
+
+/* Assinatura: traço de marca-texto atrás da palavra-chave (<mark>). Pontas inclinadas, cobre a metade de baixo. */
+.slide mark {
+  color: inherit;
+  background-image: linear-gradient(100deg, transparent 0.06em, var(--cor-destaque) 0.14em, var(--cor-destaque) calc(100% - 0.1em), transparent calc(100% - 0.02em));
+  background-size: 100% 0.56em;
+  background-position: 0 78%;
+  background-repeat: no-repeat;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  padding: 0 0.1em;
+  margin: 0 -0.06em;
+}
+
+/* Papel: textura aprovada (assets/aprovados/textura-papel.png) aplicada por cima, em multiplicação. */
+.papel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/marcas/demo/campanhas/semana-aberta/assets/aprovados/textura-papel.png") center / cover;
+  mix-blend-mode: multiply;
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: -1;
+}
