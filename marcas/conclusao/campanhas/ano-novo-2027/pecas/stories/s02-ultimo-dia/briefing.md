@@ -30,7 +30,7 @@ Curso TSST
 
 Exclusivo para pronto pagamento
 
-Termina hoje, 31 de janeiro.
+Termina hoje.
 
 ## Legenda
 Não se aplica (Story).
@@ -58,9 +58,9 @@ Linha visual em `campanha.md`. A peça de origem na Black Friday serve de refer�
 
 ## Observações
 - Preço, condição e preço habitual iguais aos da Black Friday (confirmado pelo Rodrigo em 2026-12-14).
-- Ainda por confirmar (ver `dados-aprovados.md`): fim em 31 de janeiro de 2027 e a redação do requisito ("habilitação de nível superior"). Se algum mudar, o texto muda antes da aprovação.
+- Ainda por confirmar (ver `dados-aprovados.md`): o último dia da campanha (proposta: 31 de janeiro de 2027), que define o dia de publicação desta peça mas não aparece no texto, e a redação do requisito ("habilitação de nível superior").
 - O preço habitual (550 €) não aparece nesta peça, como na peça equivalente da Black Friday.
-- 499 € aparece sempre com a condição de pagamento e o prazo no mesmo bloco.
+- 499 € aparece sempre com a condição de pagamento no mesmo bloco. A peça não diz a data em que a campanha termina (decisão do Rodrigo, 2026-12-15).
 - O requisito não aparece neste ecrã, por espaço; está no post 06 e na landing page.
 
 ## Critérios de aceite
@@ -70,4 +70,5 @@ Linha visual em `campanha.md`. A peça de origem na Black Friday serve de refer�
 - [ ] Legível em miniatura no telemóvel
 - [ ] Coerente com a linha visual da campanha (clara, azul da Conclusão)
 - [ ] Textos dentro da área segura do Story; zona do autocolante livre
-- [ ] 499 € nunca aparece sem "Exclusivo para pronto pagamento" e o prazo legíveis ao lado
+- [ ] 499 € nunca aparece sem "Exclusivo para pronto pagamento" legível ao lado
+- [ ] Sem data de fim da campanha na arte e na legenda

@@ -32,7 +32,7 @@ DÚVIDA 01
 
 COMO BENEFICIAR DOS 499 €?
 
-O preço da campanha aplica-se exclusivamente com pronto pagamento, até 31 de janeiro.
+O preço da campanha aplica-se exclusivamente com pronto pagamento.
 
 499 € — EXCLUSIVO PARA PRONTO PAGAMENTO
 
@@ -65,8 +65,6 @@ Requisito: habilitação de nível superior.
 
 INSCREVA-SE
 
-CAMPANHA ATÉ 31 DE JANEIRO
-
 ### Rodapé (todos os slides)
 Curso TSST · DESLIZE (slides 1–4)
 
@@ -87,8 +85,6 @@ A formação é totalmente online?
 
 Não. Inclui 420 horas de formação a distância e 120 horas práticas em contexto de trabalho.
 
-A campanha está disponível até 31 de janeiro de 2027.
-
 Consulte as condições completas e inscreva-se no link da bio.
 
 ## CTA
@@ -99,7 +95,7 @@ Esclareça as suas dúvidas e inscreva-se. (botão da arte: INSCREVA-SE.) → li
 - Pergunta e resposta, letras grandes; mesma grade do carrossel 02.
 - Slide 2: 499 € num cartão, com a condição a fechar o cartão. O travessão do texto é a divisão do cartão.
 - Slide 4: "NÃO!" com a barra 420/120 e as duas parcelas.
-- Slide 5: ordem das peças comerciais: curso → 499 € → condição → requisito → prazo → botão.
+- Slide 5: ordem das peças comerciais: curso → 499 € → condição → requisito → botão.
 
 ## Referências
 Linha visual em `campanha.md`. A peça de origem na Black Friday serve de referência de estrutura, não de visual.
@@ -110,14 +106,14 @@ Linha visual em `campanha.md`. A peça de origem na Black Friday serve de refer�
 - Adultos em situações reais de trabalho ou estudo; equipamento de proteção correto e completo.
 
 ## Dependências
-- Dados (chaves de dados-aprovados.md): preco-campanha, condicao-pagamento, fim-campanha, requisito-acesso, duracao, regime, iva-precos, landing-page
+- Dados (chaves de dados-aprovados.md): preco-campanha, condicao-pagamento, requisito-acesso, duracao, regime, iva-precos, landing-page
 - Publicações: nenhuma
 
 ## Observações
 - Preço, condição e preço habitual iguais aos da Black Friday (confirmado pelo Rodrigo em 2026-12-14).
-- Ainda por confirmar (ver `dados-aprovados.md`): fim em 31 de janeiro de 2027 e a redação do requisito ("habilitação de nível superior"). Se algum mudar, o texto muda antes da aprovação.
+- Ainda por confirmar (ver `dados-aprovados.md`): a redação do requisito ("habilitação de nível superior"). Se mudar, o texto muda antes da aprovação.
 - O preço habitual (550 €) não aparece nesta peça, como na peça equivalente da Black Friday.
-- 499 € aparece sempre com a condição de pagamento e o prazo no mesmo bloco.
+- 499 € aparece sempre com a condição de pagamento no mesmo bloco. A peça não diz a data em que a campanha termina (decisão do Rodrigo, 2026-12-15).
 
 ## Critérios de aceite
 - [ ] Texto da arte idêntico ao aprovado neste briefing
@@ -125,4 +121,5 @@ Linha visual em `campanha.md`. A peça de origem na Black Friday serve de refer�
 - [ ] Uma leitura principal clara, uma secundária e CTA identificável
 - [ ] Legível em miniatura no telemóvel
 - [ ] Coerente com a linha visual da campanha (clara, azul da Conclusão)
-- [ ] 499 € nunca aparece sem "Exclusivo para pronto pagamento" e o prazo legíveis ao lado
+- [ ] 499 € nunca aparece sem "Exclusivo para pronto pagamento" legível ao lado
+- [ ] Sem data de fim da campanha na arte e na legenda

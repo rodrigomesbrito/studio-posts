@@ -20,7 +20,7 @@
 | diferenca-precos | Poupança face ao preço habitual | 51 € | verificado | BF; 550 € − 499 € |
 | condicao-pagamento | Condição obrigatória do preço da campanha | Exclusivo para pronto pagamento — sempre legível junto de 499 € | verificado | usuário em 2026-12-14 (preços e condições iguais aos da Black Friday); BF |
 | inicio-campanha | Primeiro dia da campanha | — (proposta: 16 de dezembro de 2026) | pendente | briefing: "dezembro"; usuário em 2026-12-14: "é para quarta-feira" (16/12), a confirmar como dia de entrada no ar |
-| fim-campanha | Último dia da campanha | — (proposta: 31 de janeiro de 2027) | pendente | briefing: "até final de janeiro" |
+| fim-campanha | Último dia da campanha (só para o calendário: não é comunicado na landing page nem nas peças) | — (proposta: 31 de janeiro de 2027) | pendente | briefing: "até final de janeiro"; usuário em 2026-12-15: a data de fim não aparece na landing page nem nos posts. Define só o dia dos posts 05, 06 e s02 |
 | landing-page | Landing page da campanha (destino de todas as peças) | — (existente: https://black-tsst.conclusao.pt/) | pendente | briefing: "usar a landing page já existente". Hoje a página mostra a Black Friday de 27–30/11; precisa ser adaptada e ter o endereço confirmado |
 | link-curso | Página oficial do curso | https://loja.conclusao.pt/seguranca-e-higiene-no-trabalho/164-tecnico-superior-de-seguranca-no-trabalho-tsst.html | verificado | BF; página no ar em 2026-12-14 |
 | requisito-acesso | Requisito de acesso comunicado na campanha | — (BF: "Licenciatura obrigatória"; landing page: "habilitação de nível superior, do bacharelato ao doutoramento"; página oficial: "Licenciatura/Bacharelato") | pendente | três redações diferentes; escolher uma |

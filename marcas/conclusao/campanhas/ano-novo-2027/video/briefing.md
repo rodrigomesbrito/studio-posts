@@ -31,7 +31,7 @@ A copy final é escrita depois da aprovação desta estrutura.
 | 5 a 18 s | Porquê | A Segurança no Trabalho é uma função de que todas as empresas precisam. Quem a exerce precisa de formação técnica | — |
 | 18 a 38 s | O curso | Curso TSST da Conclusão: 540 horas, 420 h a distância e 120 h de prática em contexto de trabalho, homologado pela ACT | `duracao`, `regime`, `homologacao` |
 | 38 a 44 s | Para quem | Requisito de acesso [PENDENTE: redação a confirmar] | `requisito-acesso` |
-| 44 a 54 s | Oferta | 499 €, com "Exclusivo para pronto pagamento" e o prazo [PENDENTE: fim a confirmar, proposta 31 de janeiro] no mesmo ecrã do preço. "Preço habitual: 550 €" riscado, menor, é opcional | `preco-campanha`, `condicao-pagamento`, `comparacao-precos`, `fim-campanha` |
+| 44 a 54 s | Oferta | 499 €, com "Exclusivo para pronto pagamento" no mesmo ecrã do preço. Sem data de fim da campanha (decisão do Rodrigo, 2026-12-15). "Preço habitual: 550 €" riscado, menor, é opcional | `preco-campanha`, `condicao-pagamento`, `comparacao-precos` |
 | 54 a 60 s | Chamada | Convite para a landing page, com o logótipo da Conclusão | `landing-page` |
 
 ## Linha visual

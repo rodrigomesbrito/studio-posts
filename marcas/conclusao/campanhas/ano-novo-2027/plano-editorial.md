@@ -25,7 +25,7 @@ Três pilares, um por momento da campanha:
 |---|---|---|
 | Decisão | O ano novo é o momento de decidir o próximo passo profissional | Abertura, vídeo |
 | Valor | 540 horas, homologação ACT, e-learning com prática, para quem tem formação superior | Carrosséis, post de credibilidade |
-| Oportunidade | 499 € até ao fim de janeiro | Todas as peças com preço, última semana |
+| Oportunidade | 499 €, exclusivo para pronto pagamento, na campanha de Ano Novo | Todas as peças com preço, última semana |
 
 Tom: profissional, credível, claro e próximo, como na Black Friday. Otimista, sem euforia de festas. Português de Portugal.
 
@@ -77,7 +77,7 @@ Um vídeo de chamada com cerca de 1 minuto, vertical, para Reels. O briefing est
 
 ## Inconsistências e pendências encontradas
 **Bloqueiam a aprovação das peças (não o design)**
-1. **Datas.** O usuário indicou quarta-feira, 16/12/2026, como prazo. Proposta: campanha de 16/12/2026 a 31/01/2027. Falta confirmar que 16/12 é o dia de entrada no ar e que 31/01 é o último dia. → `inicio-campanha`, `fim-campanha`
+1. **Datas.** O usuário indicou quarta-feira, 16/12/2026, como prazo. Proposta: campanha de 16/12/2026 a 31/01/2027. Falta confirmar que 16/12 é o dia de entrada no ar e que 31/01 é o último dia. Desde 2026-12-15 a data de fim não é comunicada na landing page nem nas peças; continua a ser precisa para marcar os posts 05, 06 e s02. → `inicio-campanha`, `fim-campanha`
 2. **Requisito de acesso.** Três redações em uso: "Licenciatura obrigatória" (peças da Black Friday), "habilitação de nível superior, do bacharelato ao doutoramento" (landing page) e "Licenciatura/Bacharelato" (página oficial, consultada em 2026-12-14). A copy usa a da landing page. Confirmar. → `requisito-acesso`
 3. **Landing page.** Vai ser repaginada (decisão de 2026-12-14). Falta decidir o endereço: `black-tsst.conclusao.pt` contém "black". → `landing-page`
 
@@ -104,3 +104,4 @@ Um vídeo de chamada com cerca de 1 minuto, vertical, para Reels. O briefing est
 | 2026-12-14 | Publicações criadas e copy proposta escrita nos `briefing.md`; `GUIA-DO-DESIGNER.md` e secção "Equipe" do `CLAUDE.md` acrescentados | Pedido do usuário: tudo completo nos arquivos para o designer | usuário |
 | 2026-12-14 | Copy escrita com valores assumidos enquanto os dados estão pendentes: "Exclusivo para pronto pagamento", fim em 31/01/2027, requisito "habilitação de nível superior", sem 550 € riscado | Não bloquear o designer; os dados continuam `pendente` e travam a aprovação | decisão técnica |
 | 2026-12-14 | Preços, valores e condições iguais aos da Black Friday; "Preço habitual: 550 €" entra na arte do 01 e do s01 e nas legendas do 03, 05 e 06 | Confirmação do usuário | usuário |
+| 2026-12-15 | A data de fim da campanha sai da landing page e dos textos de todos os posts, Stories e do vídeo; os posts 05, 06 e s02 mantêm "última semana" e "último dia", sem data | Pedido do usuário: "não precisa falar que vai terminar no dia" | usuário |

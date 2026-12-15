@@ -32,8 +32,6 @@ Curso Técnico Superior de Segurança no Trabalho
 
 Exclusivo para pronto pagamento
 
-Até 31 de janeiro
-
 Requisito: habilitação de nível superior.
 
 INSCREVA-SE
@@ -45,7 +43,7 @@ Se um deles é desenvolver competências técnicas em Segurança no Trabalho, es
 
 O curso de Técnico Superior de Segurança no Trabalho (TSST) da Conclusão tem 540 horas, inclui 120 horas de formação prática em contexto de trabalho e é homologado pela Autoridade para as Condições do Trabalho (ACT).
 
-Campanha de Ano Novo: 499 €, exclusivo para pronto pagamento, até 31 de janeiro de 2027.
+Campanha de Ano Novo: 499 €, exclusivo para pronto pagamento.
 
 Preço habitual: 550 €.
 
@@ -71,14 +69,14 @@ Linha visual em `campanha.md`. A peça de origem na Black Friday serve de refer�
 - Adultos em situações reais de trabalho ou estudo; equipamento de proteção correto e completo.
 
 ## Dependências
-- Dados (chaves de dados-aprovados.md): preco-campanha, condicao-pagamento, fim-campanha, requisito-acesso, duracao, homologacao, iva-precos, landing-page, preco-habitual, comparacao-precos
+- Dados (chaves de dados-aprovados.md): preco-campanha, condicao-pagamento, requisito-acesso, duracao, homologacao, iva-precos, landing-page, preco-habitual, comparacao-precos
 - Publicações: nenhuma
 
 ## Observações
 - Preço, condição e preço habitual iguais aos da Black Friday (confirmado pelo Rodrigo em 2026-12-14).
-- Ainda por confirmar (ver `dados-aprovados.md`): fim em 31 de janeiro de 2027 e a redação do requisito ("habilitação de nível superior"). Se algum mudar, o texto muda antes da aprovação.
+- Ainda por confirmar (ver `dados-aprovados.md`): a redação do requisito ("habilitação de nível superior"). Se mudar, o texto muda antes da aprovação.
 - "Preço habitual: 550 €" aparece só na legenda, como no post 10 da Black Friday.
-- 499 € aparece sempre com a condição de pagamento e o prazo no mesmo bloco.
+- 499 € aparece sempre com a condição de pagamento no mesmo bloco. A peça não diz a data em que a campanha termina (decisão do Rodrigo, 2026-12-15).
 
 ## Critérios de aceite
 - [ ] Texto da arte idêntico ao aprovado neste briefing
@@ -86,4 +84,5 @@ Linha visual em `campanha.md`. A peça de origem na Black Friday serve de refer�
 - [ ] Uma leitura principal clara, uma secundária e CTA identificável
 - [ ] Legível em miniatura no telemóvel
 - [ ] Coerente com a linha visual da campanha (clara, azul da Conclusão)
-- [ ] 499 € nunca aparece sem "Exclusivo para pronto pagamento" e o prazo legíveis ao lado
+- [ ] 499 € nunca aparece sem "Exclusivo para pronto pagamento" legível ao lado
+- [ ] Sem data de fim da campanha na arte e na legenda

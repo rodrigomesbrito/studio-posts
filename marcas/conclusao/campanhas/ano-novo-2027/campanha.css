@@ -1,20 +1,31 @@
 /* Linguagem visual da campanha Ano Novo 2027.
    Herda marca.css.
-   Estado: PONTO DE PARTIDA (2026-12-14). Clara, com o azul da Conclusão como cor principal; sem fundo escuro.
-   Os valores finais e os elementos recorrentes entram aqui depois de a landing page e o post 01 (peça-piloto)
-   serem aprovados. Ver campanha.md › Direção de arte. */
+   Estado: valores aplicados na landing page (versão 3, 2026-12-15), a aguardar a aprovação final do Rodrigo.
+   Fundo branco e neutro; azul em blocos intencionais; laranja só para ação e oferta; nunca preto.
+   As classes dos elementos recorrentes entram aqui a partir do post 01 (peça-piloto).
+   Ver campanha.md › Direção de arte. */
 
 :root {
   /* Paleta */
-  --cor-azul: #2d9de1;         /* azul do logótipo e da loja online */
-  --cor-azul-escuro: #14608f;  /* títulos e texto sobre claro */
-  --cor-azul-claro: #eaf5fc;   /* fundos suaves e cartões */
+  --cor-azul: #2d9de1;           /* azul do logótipo: "2027", degraus, blocos; não usar em texto pequeno */
+  --cor-azul-profundo: #0c4a7d;  /* bloco da oferta, etiquetas, blocos de dados */
+  --cor-azul-medio: #0f5f9c;     /* sobretítulos, ícones e texto azul sobre branco */
+  --cor-ceu: #a8dcfc;            /* ênfase de texto sobre o azul profundo */
+  --cor-azul-final: #1b82c8;     /* fundo azul com texto branco */
+  --cor-laranja: #f06a00;        /* só ação e oferta: botão e destaque do preço, com texto branco */
+  --cor-papel: #f4f7fa;          /* fundo alternado, neutro */
+  --cor-linha: #e0e7ee;          /* contornos de cartões e divisórias */
   --cor-branco: #ffffff;
-  --cor-tinta: #343434;        /* cinzento das letras do logótipo */
+  --cor-tinta: #0b2540;          /* títulos e texto principal, no lugar do preto */
+  --cor-texto-suave: #4a5b6c;    /* texto de apoio */
 
   /* Papéis usados pelos templates da base */
   --cor-fundo: var(--cor-branco);
   --cor-destaque: var(--cor-azul);
-  --cor-sobre-destaque: #ffffff;
-  --cor-suave: var(--cor-azul-claro);
+  --cor-sobre-destaque: var(--cor-tinta);  /* sobre o azul da marca o texto vai em tinta */
+  --cor-suave: var(--cor-papel);
+
+  /* Degraus: o grafismo da campanha ("o próximo passo"). Aplicar com clip-path num bloco de cor lisa,
+     na base da peça:  .degraus { background: var(--cor-azul); clip-path: var(--forma-degraus); } */
+  --forma-degraus: polygon(0 100%, 0 66.67%, 34% 66.67%, 34% 33.33%, 67% 33.33%, 67% 0, 100% 0, 100% 100%);
 }

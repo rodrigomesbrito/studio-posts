@@ -13,7 +13,7 @@
 - Origem: nova; abre a última semana
 
 ## Objetivo
-Avisar que a campanha termina no domingo e levar os indecisos à landing page.
+Avisar que a campanha está na última semana e levar os indecisos à landing page.
 
 ## Público
 Pessoas com formação superior (do bacharelato ao doutoramento) que querem desenvolver competências técnicas em Segurança no Trabalho: quem quer reorientar a carreira, quem já trabalha perto da área e quem quer valorizar o percurso.
@@ -32,8 +32,6 @@ Curso Técnico Superior de Segurança no Trabalho
 
 Exclusivo para pronto pagamento
 
-Até 31 de janeiro
-
 Requisito: habilitação de nível superior.
 
 INSCREVA-SE
@@ -51,7 +49,7 @@ Preço habitual: 550 €.
 
 Requisito de acesso: habilitação de nível superior.
 
-A campanha termina no domingo, 31 de janeiro de 2027. Consulte as condições e inscreva-se no link da bio.
+Consulte as condições e inscreva-se no link da bio.
 
 ## CTA
 Inscreva-se. (botão da arte: INSCREVA-SE.) → link na bio → landing page da campanha (dados-aprovados › landing-page; só com a página repaginada e no ar).
@@ -75,9 +73,9 @@ Linha visual em `campanha.md`. A peça de origem na Black Friday serve de refer�
 
 ## Observações
 - Preço, condição e preço habitual iguais aos da Black Friday (confirmado pelo Rodrigo em 2026-12-14).
-- Ainda por confirmar (ver `dados-aprovados.md`): fim em 31 de janeiro de 2027 e a redação do requisito ("habilitação de nível superior"). Se algum mudar, o texto muda antes da aprovação.
+- Ainda por confirmar (ver `dados-aprovados.md`): o último dia da campanha (proposta: 31 de janeiro de 2027), que define o dia de publicação desta peça mas não aparece no texto, e a redação do requisito ("habilitação de nível superior").
 - "Preço habitual: 550 €" aparece só na legenda, como no post 10 da Black Friday.
-- 499 € aparece sempre com a condição de pagamento e o prazo no mesmo bloco.
+- 499 € aparece sempre com a condição de pagamento no mesmo bloco. A peça não diz a data em que a campanha termina (decisão do Rodrigo, 2026-12-15).
 
 ## Critérios de aceite
 - [ ] Texto da arte idêntico ao aprovado neste briefing
@@ -85,4 +83,5 @@ Linha visual em `campanha.md`. A peça de origem na Black Friday serve de refer�
 - [ ] Uma leitura principal clara, uma secundária e CTA identificável
 - [ ] Legível em miniatura no telemóvel
 - [ ] Coerente com a linha visual da campanha (clara, azul da Conclusão)
-- [ ] 499 € nunca aparece sem "Exclusivo para pronto pagamento" e o prazo legíveis ao lado
+- [ ] 499 € nunca aparece sem "Exclusivo para pronto pagamento" legível ao lado
+- [ ] Sem data de fim da campanha na arte e na legenda
